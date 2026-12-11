@@ -1,0 +1,24 @@
+# NOTICE — Third-party data and audio / 第三方数据与音频说明
+
+The code in this repository is MIT-licensed (see `LICENSE`). The assets below are **not** covered by the MIT licence and keep their own terms.
+
+## Vocabulary / 词库
+
+- Source: https://github.com/exam-data/CETVocabulary
+- Based on: 《全国大学英语四、六级考试大纲（2016 年修订版）》
+- Licence: **CC BY-NC-SA 4.0 — non-commercial use only**
+- Licence text: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+## Pronunciation audio / 发音
+
+- Source: https://github.com/ismartcoding/endict
+- Dictionary data upstream: ECDICT, https://github.com/skywind3000/ECDICT (MIT)
+- The upstream project does not state a separate redistribution licence for the audio files.
+- Included here for personal study. Do not redistribute commercially.
+- Audio files in the public repository are re-encoded to 32 kbps mono to reduce size.
+
+## Example sentences / 例句
+
+- Sourced from public exam papers, news and corpora. Copyright remains with the original sources.
+
+If you are a rights holder and would like content removed, please open an issue.

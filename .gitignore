@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+progress.json
+cet6_progress_*.json
+.omo/
+CET6-Vocab-Release.zip
+CET6-Vocab-Release/

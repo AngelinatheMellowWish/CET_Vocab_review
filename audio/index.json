@@ -1,0 +1,5029 @@
+{
+  "source": "https://github.com/ismartcoding/endict",
+  "cdn": "https://cdn.jsdelivr.net/gh/ismartcoding/endict@main/audio/",
+  "note": "ECDICT 词典发音，英式/美式 mp3；许可未单独标注，仅供个人学习使用。",
+  "accents": {
+    "uk": {
+      "available": 1247,
+      "total": 1253
+    },
+    "us": {
+      "available": 1247,
+      "total": 1253
+    }
+  },
+  "words": {
+    "appropriate": {
+      "uk": true,
+      "us": true
+    },
+    "cognitive": {
+      "uk": true,
+      "us": true
+    },
+    "skim": {
+      "uk": true,
+      "us": true
+    },
+    "excerpt": {
+      "uk": true,
+      "us": true
+    },
+    "transition": {
+      "uk": true,
+      "us": true
+    },
+    "adolescent": {
+      "uk": true,
+      "us": true
+    },
+    "slash": {
+      "uk": true,
+      "us": true
+    },
+    "haven": {
+      "uk": true,
+      "us": true
+    },
+    "mar": {
+      "uk": true,
+      "us": true
+    },
+    "trait": {
+      "uk": true,
+      "us": true
+    },
+    "chronic": {
+      "uk": true,
+      "us": true
+    },
+    "diminish": {
+      "uk": true,
+      "us": true
+    },
+    "jack": {
+      "uk": true,
+      "us": true
+    },
+    "obscure": {
+      "uk": true,
+      "us": true
+    },
+    "prolong": {
+      "uk": true,
+      "us": true
+    },
+    "random": {
+      "uk": true,
+      "us": true
+    },
+    "ecosystem": {
+      "uk": true,
+      "us": true
+    },
+    "epidemic": {
+      "uk": true,
+      "us": true
+    },
+    "foster": {
+      "uk": true,
+      "us": true
+    },
+    "subtle": {
+      "uk": true,
+      "us": true
+    },
+    "crude": {
+      "uk": true,
+      "us": true
+    },
+    "proofread": {
+      "uk": true,
+      "us": true
+    },
+    "skeptical": {
+      "uk": true,
+      "us": true
+    },
+    "vice": {
+      "uk": true,
+      "us": true
+    },
+    "celebrity": {
+      "uk": true,
+      "us": true
+    },
+    "census": {
+      "uk": true,
+      "us": true
+    },
+    "subsidy": {
+      "uk": true,
+      "us": true
+    },
+    "linguistic": {
+      "uk": true,
+      "us": true
+    },
+    "referee": {
+      "uk": true,
+      "us": true
+    },
+    "suicide": {
+      "uk": true,
+      "us": true
+    },
+    "suppress": {
+      "uk": true,
+      "us": true
+    },
+    "elaborate": {
+      "uk": true,
+      "us": true
+    },
+    "premium": {
+      "uk": true,
+      "us": true
+    },
+    "ambiguous": {
+      "uk": true,
+      "us": true
+    },
+    "etiquette": {
+      "uk": true,
+      "us": true
+    },
+    "esteem": {
+      "uk": true,
+      "us": true
+    },
+    "hemisphere": {
+      "uk": true,
+      "us": true
+    },
+    "nurture": {
+      "uk": true,
+      "us": true
+    },
+    "cathedral": {
+      "uk": true,
+      "us": true
+    },
+    "stereotype": {
+      "uk": true,
+      "us": true
+    },
+    "sue": {
+      "uk": true,
+      "us": true
+    },
+    "endeavor": {
+      "uk": true,
+      "us": true
+    },
+    "profile": {
+      "uk": true,
+      "us": true
+    },
+    "pyramid": {
+      "uk": true,
+      "us": true
+    },
+    "activate": {
+      "uk": true,
+      "us": true
+    },
+    "debris": {
+      "uk": true,
+      "us": true
+    },
+    "lawsuit": {
+      "uk": true,
+      "us": true
+    },
+    "conceive": {
+      "uk": true,
+      "us": true
+    },
+    "intellect": {
+      "uk": true,
+      "us": true
+    },
+    "momentum": {
+      "uk": true,
+      "us": true
+    },
+    "monopoly": {
+      "uk": true,
+      "us": true
+    },
+    "quest": {
+      "uk": true,
+      "us": true
+    },
+    "tenant": {
+      "uk": true,
+      "us": true
+    },
+    "assert": {
+      "uk": true,
+      "us": true
+    },
+    "extract": {
+      "uk": true,
+      "us": true
+    },
+    "inherent": {
+      "uk": true,
+      "us": true
+    },
+    "navigate": {
+      "uk": true,
+      "us": true
+    },
+    "portray": {
+      "uk": true,
+      "us": true
+    },
+    "expedition": {
+      "uk": true,
+      "us": true
+    },
+    "hypothesis": {
+      "uk": true,
+      "us": true
+    },
+    "incorporate": {
+      "uk": true,
+      "us": true
+    },
+    "precede": {
+      "uk": true,
+      "us": true
+    },
+    "prey": {
+      "uk": true,
+      "us": true
+    },
+    "revive": {
+      "uk": true,
+      "us": true
+    },
+    "toxic": {
+      "uk": true,
+      "us": true
+    },
+    "underlie": {
+      "uk": true,
+      "us": true
+    },
+    "entity": {
+      "uk": true,
+      "us": true
+    },
+    "penguin": {
+      "uk": true,
+      "us": true
+    },
+    "pesticide": {
+      "uk": true,
+      "us": true
+    },
+    "prestige": {
+      "uk": true,
+      "us": true
+    },
+    "syndrome": {
+      "uk": true,
+      "us": true
+    },
+    "alien": {
+      "uk": true,
+      "us": true
+    },
+    "array": {
+      "uk": true,
+      "us": true
+    },
+    "correlate": {
+      "uk": true,
+      "us": true
+    },
+    "knight": {
+      "uk": true,
+      "us": true
+    },
+    "longevity": {
+      "uk": true,
+      "us": true
+    },
+    "sculpture": {
+      "uk": true,
+      "us": true
+    },
+    "thrill": {
+      "uk": true,
+      "us": true
+    },
+    "tribe": {
+      "uk": true,
+      "us": true
+    },
+    "exotic": {
+      "uk": true,
+      "us": true
+    },
+    "illiterate": {
+      "uk": true,
+      "us": true
+    },
+    "manifest": {
+      "uk": true,
+      "us": true
+    },
+    "nonetheless": {
+      "uk": true,
+      "us": true
+    },
+    "retrieve": {
+      "uk": true,
+      "us": true
+    },
+    "alleviate": {
+      "uk": true,
+      "us": true
+    },
+    "casino": {
+      "uk": true,
+      "us": true
+    },
+    "demographic": {
+      "uk": true,
+      "us": true
+    },
+    "depict": {
+      "uk": true,
+      "us": true
+    },
+    "hurricane": {
+      "uk": true,
+      "us": true
+    },
+    "linger": {
+      "uk": true,
+      "us": true
+    },
+    "testify": {
+      "uk": true,
+      "us": true
+    },
+    "dwell": {
+      "uk": true,
+      "us": true
+    },
+    "fraud": {
+      "uk": true,
+      "us": true
+    },
+    "intervene": {
+      "uk": true,
+      "us": true
+    },
+    "medication": {
+      "uk": true,
+      "us": true
+    },
+    "merge": {
+      "uk": true,
+      "us": true
+    },
+    "snap": {
+      "uk": true,
+      "us": true
+    },
+    "spectator": {
+      "uk": true,
+      "us": true
+    },
+    "tempt": {
+      "uk": true,
+      "us": true
+    },
+    "trivial": {
+      "uk": true,
+      "us": true
+    },
+    "wholesale": {
+      "uk": true,
+      "us": true
+    },
+    "allocate": {
+      "uk": true,
+      "us": true
+    },
+    "divert": {
+      "uk": true,
+      "us": true
+    },
+    "hop": {
+      "uk": true,
+      "us": true
+    },
+    "legitimate": {
+      "uk": true,
+      "us": true
+    },
+    "lure": {
+      "uk": true,
+      "us": true
+    },
+    "offspring": {
+      "uk": true,
+      "us": true
+    },
+    "olive": {
+      "uk": true,
+      "us": true
+    },
+    "practitioner": {
+      "uk": true,
+      "us": true
+    },
+    "rigid": {
+      "uk": true,
+      "us": true
+    },
+    "destiny": {
+      "uk": true,
+      "us": true
+    },
+    "devastate": {
+      "uk": true,
+      "us": true
+    },
+    "imperative": {
+      "uk": true,
+      "us": true
+    },
+    "ritual": {
+      "uk": true,
+      "us": true
+    },
+    "aggravate": {
+      "uk": true,
+      "us": true
+    },
+    "coral": {
+      "uk": true,
+      "us": true
+    },
+    "distort": {
+      "uk": true,
+      "us": true
+    },
+    "eligible": {
+      "uk": true,
+      "us": true
+    },
+    "hierarchy": {
+      "uk": true,
+      "us": true
+    },
+    "indulge": {
+      "uk": true,
+      "us": true
+    },
+    "masculine": {
+      "uk": true,
+      "us": true
+    },
+    "paradise": {
+      "uk": true,
+      "us": true
+    },
+    "plausible": {
+      "uk": true,
+      "us": true
+    },
+    "revenge": {
+      "uk": true,
+      "us": true
+    },
+    "rotate": {
+      "uk": true,
+      "us": true
+    },
+    "sentiment": {
+      "uk": true,
+      "us": true
+    },
+    "surpass": {
+      "uk": true,
+      "us": true
+    },
+    "threshold": {
+      "uk": true,
+      "us": true
+    },
+    "unprecedented": {
+      "uk": true,
+      "us": true
+    },
+    "vaccine": {
+      "uk": true,
+      "us": true
+    },
+    "vocal": {
+      "uk": true,
+      "us": true
+    },
+    "boycott": {
+      "uk": true,
+      "us": true
+    },
+    "coincide": {
+      "uk": true,
+      "us": true
+    },
+    "conserve": {
+      "uk": true,
+      "us": true
+    },
+    "constrain": {
+      "uk": true,
+      "us": true
+    },
+    "detach": {
+      "uk": true,
+      "us": true
+    },
+    "predator": {
+      "uk": true,
+      "us": true
+    },
+    "probe": {
+      "uk": true,
+      "us": true
+    },
+    "prone": {
+      "uk": true,
+      "us": true
+    },
+    "sanctuary": {
+      "uk": true,
+      "us": true
+    },
+    "scrutiny": {
+      "uk": true,
+      "us": true
+    },
+    "spectrum": {
+      "uk": true,
+      "us": true
+    },
+    "spider": {
+      "uk": true,
+      "us": true
+    },
+    "subordinate": {
+      "uk": true,
+      "us": true
+    },
+    "subscribe": {
+      "uk": true,
+      "us": true
+    },
+    "tactic": {
+      "uk": true,
+      "us": true
+    },
+    "turtle": {
+      "uk": true,
+      "us": true
+    },
+    "cocktail": {
+      "uk": true,
+      "us": true
+    },
+    "compliment": {
+      "uk": true,
+      "us": true
+    },
+    "helmet": {
+      "uk": true,
+      "us": true
+    },
+    "iceberg": {
+      "uk": true,
+      "us": true
+    },
+    "illuminate": {
+      "uk": true,
+      "us": true
+    },
+    "inertia": {
+      "uk": true,
+      "us": true
+    },
+    "magnify": {
+      "uk": true,
+      "us": true
+    },
+    "metropolitan": {
+      "uk": true,
+      "us": true
+    },
+    "mindset": {
+      "uk": true,
+      "us": true
+    },
+    "molecule": {
+      "uk": true,
+      "us": true
+    },
+    "premise": {
+      "uk": true,
+      "us": true
+    },
+    "salvage": {
+      "uk": true,
+      "us": true
+    },
+    "turnover": {
+      "uk": true,
+      "us": true
+    },
+    "abnormal": {
+      "uk": true,
+      "us": true
+    },
+    "absurd": {
+      "uk": true,
+      "us": true
+    },
+    "anonymous": {
+      "uk": true,
+      "us": true
+    },
+    "chamber": {
+      "uk": true,
+      "us": true
+    },
+    "complement": {
+      "uk": true,
+      "us": true
+    },
+    "conducive": {
+      "uk": true,
+      "us": true
+    },
+    "confer": {
+      "uk": true,
+      "us": true
+    },
+    "conspicuous": {
+      "uk": true,
+      "us": true
+    },
+    "courtesy": {
+      "uk": true,
+      "us": true
+    },
+    "disclose": {
+      "uk": true,
+      "us": true
+    },
+    "embody": {
+      "uk": true,
+      "us": true
+    },
+    "fragile": {
+      "uk": true,
+      "us": true
+    },
+    "grid": {
+      "uk": true,
+      "us": true
+    },
+    "inject": {
+      "uk": true,
+      "us": true
+    },
+    "loom": {
+      "uk": true,
+      "us": true
+    },
+    "overturn": {
+      "uk": true,
+      "us": true
+    },
+    "poultry": {
+      "uk": true,
+      "us": true
+    },
+    "propel": {
+      "uk": true,
+      "us": true
+    },
+    "recipe": {
+      "uk": true,
+      "us": true
+    },
+    "texture": {
+      "uk": true,
+      "us": true
+    },
+    "trillion": {
+      "uk": true,
+      "us": true
+    },
+    "virgin": {
+      "uk": true,
+      "us": true
+    },
+    "archive": {
+      "uk": true,
+      "us": true
+    },
+    "chancellor": {
+      "uk": true,
+      "us": true
+    },
+    "deduce": {
+      "uk": true,
+      "us": true
+    },
+    "default": {
+      "uk": true,
+      "us": true
+    },
+    "domain": {
+      "uk": true,
+      "us": true
+    },
+    "extravagant": {
+      "uk": true,
+      "us": true
+    },
+    "feminine": {
+      "uk": true,
+      "us": true
+    },
+    "finite": {
+      "uk": true,
+      "us": true
+    },
+    "fiscal": {
+      "uk": true,
+      "us": true
+    },
+    "hamper": {
+      "uk": true,
+      "us": true
+    },
+    "hockey": {
+      "uk": true,
+      "us": true
+    },
+    "hybrid": {
+      "uk": true,
+      "us": true
+    },
+    "intrinsic": {
+      "uk": true,
+      "us": true
+    },
+    "intuition": {
+      "uk": true,
+      "us": true
+    },
+    "pant": {
+      "uk": true,
+      "us": true
+    },
+    "pest": {
+      "uk": true,
+      "us": true
+    },
+    "reconcile": {
+      "uk": true,
+      "us": true
+    },
+    "renaissance": {
+      "uk": true,
+      "us": true
+    },
+    "sanction": {
+      "uk": true,
+      "us": true
+    },
+    "slack": {
+      "uk": true,
+      "us": true
+    },
+    "subsistence": {
+      "uk": true,
+      "us": true
+    },
+    "unify": {
+      "uk": true,
+      "us": true
+    },
+    "vulgar": {
+      "uk": true,
+      "us": true
+    },
+    "antibiotic": {
+      "uk": true,
+      "us": true
+    },
+    "bald": {
+      "uk": true,
+      "us": true
+    },
+    "contemplate": {
+      "uk": true,
+      "us": true
+    },
+    "cumulative": {
+      "uk": true,
+      "us": true
+    },
+    "dubious": {
+      "uk": true,
+      "us": true
+    },
+    "entail": {
+      "uk": true,
+      "us": true
+    },
+    "erect": {
+      "uk": true,
+      "us": true
+    },
+    "expire": {
+      "uk": true,
+      "us": true
+    },
+    "extinct": {
+      "uk": true,
+      "us": true
+    },
+    "hardy": {
+      "uk": true,
+      "us": true
+    },
+    "hawk": {
+      "uk": true,
+      "us": true
+    },
+    "ideology": {
+      "uk": true,
+      "us": true
+    },
+    "integral": {
+      "uk": true,
+      "us": true
+    },
+    "intricate": {
+      "uk": true,
+      "us": true
+    },
+    "legacy": {
+      "uk": true,
+      "us": true
+    },
+    "lever": {
+      "uk": true,
+      "us": true
+    },
+    "mediate": {
+      "uk": true,
+      "us": true
+    },
+    "metabolism": {
+      "uk": true,
+      "us": true
+    },
+    "patrol": {
+      "uk": true,
+      "us": true
+    },
+    "premature": {
+      "uk": true,
+      "us": true
+    },
+    "reckless": {
+      "uk": true,
+      "us": true
+    },
+    "repel": {
+      "uk": true,
+      "us": true
+    },
+    "shield": {
+      "uk": true,
+      "us": true
+    },
+    "simultaneous": {
+      "uk": true,
+      "us": true
+    },
+    "snail": {
+      "uk": true,
+      "us": true
+    },
+    "terminate": {
+      "uk": true,
+      "us": true
+    },
+    "tow": {
+      "uk": true,
+      "us": true
+    },
+    "tumble": {
+      "uk": true,
+      "us": true
+    },
+    "adhere": {
+      "uk": true,
+      "us": true
+    },
+    "analogy": {
+      "uk": true,
+      "us": true
+    },
+    "catastrophe": {
+      "uk": true,
+      "us": true
+    },
+    "certify": {
+      "uk": true,
+      "us": true
+    },
+    "chunk": {
+      "uk": true,
+      "us": true
+    },
+    "cocaine": {
+      "uk": true,
+      "us": true
+    },
+    "collide": {
+      "uk": true,
+      "us": true
+    },
+    "degrade": {
+      "uk": true,
+      "us": true
+    },
+    "displace": {
+      "uk": true,
+      "us": true
+    },
+    "drawback": {
+      "uk": true,
+      "us": true
+    },
+    "erupt": {
+      "uk": true,
+      "us": true
+    },
+    "evoke": {
+      "uk": true,
+      "us": true
+    },
+    "hitherto": {
+      "uk": true,
+      "us": true
+    },
+    "irritate": {
+      "uk": true,
+      "us": true
+    },
+    "jeopardize": {
+      "uk": true,
+      "us": true
+    },
+    "medieval": {
+      "uk": true,
+      "us": true
+    },
+    "midst": {
+      "uk": true,
+      "us": true
+    },
+    "milestone": {
+      "uk": true,
+      "us": true
+    },
+    "multitude": {
+      "uk": true,
+      "us": true
+    },
+    "offset": {
+      "uk": true,
+      "us": true
+    },
+    "operative": {
+      "uk": true,
+      "us": true
+    },
+    "predecessor": {
+      "uk": true,
+      "us": true
+    },
+    "rap": {
+      "uk": true,
+      "us": true
+    },
+    "refute": {
+      "uk": true,
+      "us": true
+    },
+    "scenario": {
+      "uk": true,
+      "us": true
+    },
+    "slump": {
+      "uk": true,
+      "us": true
+    },
+    "sob": {
+      "uk": true,
+      "us": true
+    },
+    "summon": {
+      "uk": true,
+      "us": true
+    },
+    "superstition": {
+      "uk": true,
+      "us": true
+    },
+    "tribute": {
+      "uk": true,
+      "us": true
+    },
+    "unfold": {
+      "uk": true,
+      "us": true
+    },
+    "whereby": {
+      "uk": true,
+      "us": true
+    },
+    "accessory": {
+      "uk": true,
+      "us": true
+    },
+    "arrogant": {
+      "uk": true,
+      "us": true
+    },
+    "aspire": {
+      "uk": true,
+      "us": true
+    },
+    "autonomous": {
+      "uk": true,
+      "us": true
+    },
+    "brisk": {
+      "uk": true,
+      "us": true
+    },
+    "casualty": {
+      "uk": true,
+      "us": true
+    },
+    "closet": {
+      "uk": true,
+      "us": true
+    },
+    "duplicate": {
+      "uk": true,
+      "us": true
+    },
+    "evade": {
+      "uk": true,
+      "us": true
+    },
+    "evaporate": {
+      "uk": true,
+      "us": true
+    },
+    "flip": {
+      "uk": true,
+      "us": true
+    },
+    "immerse": {
+      "uk": true,
+      "us": true
+    },
+    "impart": {
+      "uk": true,
+      "us": true
+    },
+    "intimidate": {
+      "uk": true,
+      "us": true
+    },
+    "juvenile": {
+      "uk": true,
+      "us": true
+    },
+    "numerical": {
+      "uk": true,
+      "us": true
+    },
+    "perpetual": {
+      "uk": true,
+      "us": true
+    },
+    "pilgrim": {
+      "uk": true,
+      "us": true
+    },
+    "ponder": {
+      "uk": true,
+      "us": true
+    },
+    "prosper": {
+      "uk": true,
+      "us": true
+    },
+    "reassure": {
+      "uk": true,
+      "us": true
+    },
+    "safeguard": {
+      "uk": true,
+      "us": true
+    },
+    "saturate": {
+      "uk": true,
+      "us": true
+    },
+    "scrape": {
+      "uk": true,
+      "us": true
+    },
+    "shark": {
+      "uk": true,
+      "us": true
+    },
+    "signify": {
+      "uk": true,
+      "us": true
+    },
+    "simulate": {
+      "uk": true,
+      "us": true
+    },
+    "tenure": {
+      "uk": true,
+      "us": true
+    },
+    "warrant": {
+      "uk": true,
+      "us": true
+    },
+    "adverse": {
+      "uk": true,
+      "us": true
+    },
+    "agony": {
+      "uk": true,
+      "us": true
+    },
+    "alternate": {
+      "uk": true,
+      "us": true
+    },
+    "amplify": {
+      "uk": true,
+      "us": true
+    },
+    "bizarre": {
+      "uk": true,
+      "us": true
+    },
+    "captive": {
+      "uk": true,
+      "us": true
+    },
+    "comic": {
+      "uk": true,
+      "us": true
+    },
+    "constituent": {
+      "uk": true,
+      "us": true
+    },
+    "converge": {
+      "uk": true,
+      "us": true
+    },
+    "credible": {
+      "uk": true,
+      "us": true
+    },
+    "cuisine": {
+      "uk": true,
+      "us": true
+    },
+    "dedicate": {
+      "uk": true,
+      "us": true
+    },
+    "deploy": {
+      "uk": true,
+      "us": true
+    },
+    "designate": {
+      "uk": true,
+      "us": true
+    },
+    "disregard": {
+      "uk": true,
+      "us": true
+    },
+    "dome": {
+      "uk": true,
+      "us": true
+    },
+    "dwarf": {
+      "uk": true,
+      "us": true
+    },
+    "embark": {
+      "uk": true,
+      "us": true
+    },
+    "embed": {
+      "uk": true,
+      "us": true
+    },
+    "emigrate": {
+      "uk": true,
+      "us": true
+    },
+    "heroin": {
+      "uk": true,
+      "us": true
+    },
+    "incur": {
+      "uk": true,
+      "us": true
+    },
+    "ingenious": {
+      "uk": true,
+      "us": true
+    },
+    "landmark": {
+      "uk": true,
+      "us": true
+    },
+    "livestock": {
+      "uk": true,
+      "us": true
+    },
+    "lottery": {
+      "uk": true,
+      "us": true
+    },
+    "lounge": {
+      "uk": true,
+      "us": true
+    },
+    "merchandise": {
+      "uk": true,
+      "us": true
+    },
+    "mock": {
+      "uk": true,
+      "us": true
+    },
+    "morale": {
+      "uk": true,
+      "us": true
+    },
+    "obsess": {
+      "uk": true,
+      "us": true
+    },
+    "oppress": {
+      "uk": true,
+      "us": true
+    },
+    "overstate": {
+      "uk": true,
+      "us": true
+    },
+    "permeate": {
+      "uk": true,
+      "us": true
+    },
+    "plead": {
+      "uk": true,
+      "us": true
+    },
+    "pottery": {
+      "uk": true,
+      "us": true
+    },
+    "recur": {
+      "uk": true,
+      "us": true
+    },
+    "solitary": {
+      "uk": true,
+      "us": true
+    },
+    "spectacle": {
+      "uk": true,
+      "us": true
+    },
+    "stroll": {
+      "uk": true,
+      "us": true
+    },
+    "stumble": {
+      "uk": true,
+      "us": true
+    },
+    "susceptible": {
+      "uk": true,
+      "us": true
+    },
+    "temperament": {
+      "uk": true,
+      "us": true
+    },
+    "testimony": {
+      "uk": true,
+      "us": true
+    },
+    "transistor": {
+      "uk": true,
+      "us": true
+    },
+    "treasury": {
+      "uk": true,
+      "us": true
+    },
+    "verse": {
+      "uk": true,
+      "us": true
+    },
+    "void": {
+      "uk": true,
+      "us": true
+    },
+    "wardrobe": {
+      "uk": true,
+      "us": true
+    },
+    "convict": {
+      "uk": true,
+      "us": true
+    },
+    "anecdote": {
+      "uk": true,
+      "us": true
+    },
+    "auction": {
+      "uk": true,
+      "us": true
+    },
+    "bishop": {
+      "uk": true,
+      "us": true
+    },
+    "bleak": {
+      "uk": true,
+      "us": true
+    },
+    "brew": {
+      "uk": true,
+      "us": true
+    },
+    "carve": {
+      "uk": true,
+      "us": true
+    },
+    "civic": {
+      "uk": true,
+      "us": true
+    },
+    "cliche": {
+      "uk": true,
+      "us": true
+    },
+    "compile": {
+      "uk": true,
+      "us": true
+    },
+    "concise": {
+      "uk": true,
+      "us": true
+    },
+    "contrive": {
+      "uk": true,
+      "us": true
+    },
+    "credential": {
+      "uk": true,
+      "us": true
+    },
+    "cripple": {
+      "uk": true,
+      "us": true
+    },
+    "custody": {
+      "uk": true,
+      "us": true
+    },
+    "discourse": {
+      "uk": true,
+      "us": true
+    },
+    "disperse": {
+      "uk": true,
+      "us": true
+    },
+    "dividend": {
+      "uk": true,
+      "us": true
+    },
+    "divine": {
+      "uk": true,
+      "us": true
+    },
+    "dole": {
+      "uk": true,
+      "us": true
+    },
+    "dub": {
+      "uk": true,
+      "us": true
+    },
+    "eccentric": {
+      "uk": true,
+      "us": true
+    },
+    "elicit": {
+      "uk": true,
+      "us": true
+    },
+    "erode": {
+      "uk": true,
+      "us": true
+    },
+    "exempt": {
+      "uk": true,
+      "us": true
+    },
+    "facet": {
+      "uk": true,
+      "us": true
+    },
+    "flatter": {
+      "uk": true,
+      "us": true
+    },
+    "foul": {
+      "uk": true,
+      "us": true
+    },
+    "fracture": {
+      "uk": true,
+      "us": true
+    },
+    "gasp": {
+      "uk": true,
+      "us": true
+    },
+    "graze": {
+      "uk": true,
+      "us": true
+    },
+    "hover": {
+      "uk": true,
+      "us": true
+    },
+    "hum": {
+      "uk": true,
+      "us": true
+    },
+    "hygiene": {
+      "uk": true,
+      "us": true
+    },
+    "impair": {
+      "uk": true,
+      "us": true
+    },
+    "inborn": {
+      "uk": true,
+      "us": true
+    },
+    "levy": {
+      "uk": true,
+      "us": true
+    },
+    "mandate": {
+      "uk": true,
+      "us": true
+    },
+    "mentor": {
+      "uk": true,
+      "us": true
+    },
+    "naive": {
+      "uk": true,
+      "us": true
+    },
+    "negligible": {
+      "uk": true,
+      "us": true
+    },
+    "nominate": {
+      "uk": true,
+      "us": true
+    },
+    "notorious": {
+      "uk": true,
+      "us": true
+    },
+    "pamphlet": {
+      "uk": true,
+      "us": true
+    },
+    "pasta": {
+      "uk": true,
+      "us": true
+    },
+    "perish": {
+      "uk": true,
+      "us": true
+    },
+    "physiological": {
+      "uk": true,
+      "us": true
+    },
+    "rectify": {
+      "uk": true,
+      "us": true
+    },
+    "reign": {
+      "uk": true,
+      "us": true
+    },
+    "robust": {
+      "uk": true,
+      "us": true
+    },
+    "sacred": {
+      "uk": true,
+      "us": true
+    },
+    "solidarity": {
+      "uk": true,
+      "us": true
+    },
+    "sovereign": {
+      "uk": true,
+      "us": true
+    },
+    "spear": {
+      "uk": true,
+      "us": true
+    },
+    "taboo": {
+      "uk": true,
+      "us": true
+    },
+    "tentative": {
+      "uk": true,
+      "us": true
+    },
+    "tile": {
+      "uk": true,
+      "us": true
+    },
+    "toil": {
+      "uk": true,
+      "us": true
+    },
+    "turbulent": {
+      "uk": true,
+      "us": true
+    },
+    "uphold": {
+      "uk": true,
+      "us": true
+    },
+    "vegetation": {
+      "uk": true,
+      "us": true
+    },
+    "verdict": {
+      "uk": true,
+      "us": true
+    },
+    "verge": {
+      "uk": true,
+      "us": true
+    },
+    "vicious": {
+      "uk": true,
+      "us": true
+    },
+    "abrupt": {
+      "uk": true,
+      "us": true
+    },
+    "acclaim": {
+      "uk": true,
+      "us": true
+    },
+    "affiliate": {
+      "uk": true,
+      "us": true
+    },
+    "align": {
+      "uk": true,
+      "us": true
+    },
+    "ape": {
+      "uk": true,
+      "us": true
+    },
+    "articulate": {
+      "uk": true,
+      "us": true
+    },
+    "assault": {
+      "uk": true,
+      "us": true
+    },
+    "auxiliary": {
+      "uk": true,
+      "us": true
+    },
+    "bust": {
+      "uk": true,
+      "us": true
+    },
+    "carbohydrate": {
+      "uk": true,
+      "us": true
+    },
+    "cluster": {
+      "uk": true,
+      "us": true
+    },
+    "coalition": {
+      "uk": true,
+      "us": true
+    },
+    "concede": {
+      "uk": true,
+      "us": true
+    },
+    "cozy": {
+      "uk": true,
+      "us": true
+    },
+    "dazzle": {
+      "uk": true,
+      "us": true
+    },
+    "deplete": {
+      "uk": true,
+      "us": true
+    },
+    "discrepancy": {
+      "uk": true,
+      "us": true
+    },
+    "dispatch": {
+      "uk": true,
+      "us": true
+    },
+    "disposition": {
+      "uk": true,
+      "us": true
+    },
+    "doctrine": {
+      "uk": true,
+      "us": true
+    },
+    "eject": {
+      "uk": true,
+      "us": true
+    },
+    "empirical": {
+      "uk": true,
+      "us": true
+    },
+    "enclose": {
+      "uk": true,
+      "us": false
+    },
+    "endow": {
+      "uk": true,
+      "us": true
+    },
+    "envisage": {
+      "uk": true,
+      "us": true
+    },
+    "feeble": {
+      "uk": true,
+      "us": true
+    },
+    "flush": {
+      "uk": true,
+      "us": true
+    },
+    "galaxy": {
+      "uk": true,
+      "us": true
+    },
+    "genre": {
+      "uk": true,
+      "us": true
+    },
+    "glitter": {
+      "uk": true,
+      "us": true
+    },
+    "greed": {
+      "uk": true,
+      "us": true
+    },
+    "groan": {
+      "uk": true,
+      "us": true
+    },
+    "ignite": {
+      "uk": true,
+      "us": true
+    },
+    "indefinite": {
+      "uk": true,
+      "us": true
+    },
+    "kidney": {
+      "uk": true,
+      "us": true
+    },
+    "limp": {
+      "uk": true,
+      "us": true
+    },
+    "nominal": {
+      "uk": true,
+      "us": true
+    },
+    "oak": {
+      "uk": true,
+      "us": true
+    },
+    "optic": {
+      "uk": true,
+      "us": true
+    },
+    "overlap": {
+      "uk": true,
+      "us": true
+    },
+    "pasture": {
+      "uk": true,
+      "us": true
+    },
+    "perplex": {
+      "uk": true,
+      "us": true
+    },
+    "prosecute": {
+      "uk": true,
+      "us": true
+    },
+    "refuge": {
+      "uk": true,
+      "us": true
+    },
+    "regime": {
+      "uk": true,
+      "us": true
+    },
+    "rehearse": {
+      "uk": true,
+      "us": true
+    },
+    "savage": {
+      "uk": true,
+      "us": true
+    },
+    "scrap": {
+      "uk": true,
+      "us": true
+    },
+    "shatter": {
+      "uk": true,
+      "us": true
+    },
+    "sober": {
+      "uk": true,
+      "us": true
+    },
+    "stall": {
+      "uk": true,
+      "us": true
+    },
+    "strand": {
+      "uk": true,
+      "us": true
+    },
+    "surveillance": {
+      "uk": true,
+      "us": true
+    },
+    "swap": {
+      "uk": true,
+      "us": true
+    },
+    "tangle": {
+      "uk": true,
+      "us": true
+    },
+    "transcend": {
+      "uk": true,
+      "us": true
+    },
+    "transient": {
+      "uk": true,
+      "us": true
+    },
+    "tropic": {
+      "uk": true,
+      "us": true
+    },
+    "trumpet": {
+      "uk": true,
+      "us": true
+    },
+    "aesthetic": {
+      "uk": true,
+      "us": true
+    },
+    "aftermath": {
+      "uk": true,
+      "us": true
+    },
+    "aristocrat": {
+      "uk": true,
+      "us": true
+    },
+    "ascend": {
+      "uk": true,
+      "us": true
+    },
+    "ascertain": {
+      "uk": true,
+      "us": true
+    },
+    "buffalo": {
+      "uk": true,
+      "us": true
+    },
+    "consecutive": {
+      "uk": true,
+      "us": true
+    },
+    "console": {
+      "uk": false,
+      "us": false
+    },
+    "crunch": {
+      "uk": true,
+      "us": true
+    },
+    "denote": {
+      "uk": true,
+      "us": true
+    },
+    "depot": {
+      "uk": true,
+      "us": true
+    },
+    "despise": {
+      "uk": true,
+      "us": true
+    },
+    "differentiate": {
+      "uk": true,
+      "us": true
+    },
+    "dinosaur": {
+      "uk": true,
+      "us": true
+    },
+    "directory": {
+      "uk": true,
+      "us": true
+    },
+    "doze": {
+      "uk": true,
+      "us": true
+    },
+    "dread": {
+      "uk": true,
+      "us": true
+    },
+    "feat": {
+      "uk": true,
+      "us": true
+    },
+    "flap": {
+      "uk": true,
+      "us": true
+    },
+    "frantic": {
+      "uk": true,
+      "us": true
+    },
+    "glare": {
+      "uk": true,
+      "us": true
+    },
+    "handicraft": {
+      "uk": true,
+      "us": true
+    },
+    "homogeneous": {
+      "uk": true,
+      "us": true
+    },
+    "impetus": {
+      "uk": true,
+      "us": true
+    },
+    "indigenous": {
+      "uk": true,
+      "us": true
+    },
+    "intrigue": {
+      "uk": true,
+      "us": true
+    },
+    "lofty": {
+      "uk": true,
+      "us": true
+    },
+    "lucrative": {
+      "uk": true,
+      "us": true
+    },
+    "metaphor": {
+      "uk": true,
+      "us": true
+    },
+    "mingle": {
+      "uk": true,
+      "us": true
+    },
+    "miniature": {
+      "uk": true,
+      "us": true
+    },
+    "moan": {
+      "uk": true,
+      "us": true
+    },
+    "monarchy": {
+      "uk": true,
+      "us": true
+    },
+    "nickname": {
+      "uk": true,
+      "us": true
+    },
+    "outfit": {
+      "uk": true,
+      "us": true
+    },
+    "poke": {
+      "uk": true,
+      "us": true
+    },
+    "preside": {
+      "uk": true,
+      "us": true
+    },
+    "radiate": {
+      "uk": true,
+      "us": true
+    },
+    "rattle": {
+      "uk": true,
+      "us": true
+    },
+    "refund": {
+      "uk": true,
+      "us": true
+    },
+    "rein": {
+      "uk": true,
+      "us": true
+    },
+    "rot": {
+      "uk": true,
+      "us": true
+    },
+    "segregate": {
+      "uk": true,
+      "us": true
+    },
+    "sensation": {
+      "uk": true,
+      "us": true
+    },
+    "snatch": {
+      "uk": true,
+      "us": true
+    },
+    "synonym": {
+      "uk": true,
+      "us": true
+    },
+    "tournament": {
+      "uk": true,
+      "us": true
+    },
+    "ultra": {
+      "uk": true,
+      "us": true
+    },
+    "unveil": {
+      "uk": true,
+      "us": true
+    },
+    "advent": {
+      "uk": true,
+      "us": true
+    },
+    "affirm": {
+      "uk": true,
+      "us": true
+    },
+    "assimilate": {
+      "uk": true,
+      "us": true
+    },
+    "audit": {
+      "uk": true,
+      "us": true
+    },
+    "autobiography": {
+      "uk": true,
+      "us": true
+    },
+    "blaze": {
+      "uk": true,
+      "us": true
+    },
+    "blunder": {
+      "uk": true,
+      "us": true
+    },
+    "brink": {
+      "uk": true,
+      "us": true
+    },
+    "burglar": {
+      "uk": true,
+      "us": true
+    },
+    "chapel": {
+      "uk": true,
+      "us": true
+    },
+    "chronicle": {
+      "uk": true,
+      "us": true
+    },
+    "clan": {
+      "uk": true,
+      "us": true
+    },
+    "commend": {
+      "uk": true,
+      "us": true
+    },
+    "commonwealth": {
+      "uk": true,
+      "us": true
+    },
+    "compress": {
+      "uk": true,
+      "us": true
+    },
+    "convene": {
+      "uk": true,
+      "us": true
+    },
+    "cram": {
+      "uk": true,
+      "us": true
+    },
+    "cricket": {
+      "uk": true,
+      "us": true
+    },
+    "cynical": {
+      "uk": true,
+      "us": true
+    },
+    "diesel": {
+      "uk": true,
+      "us": true
+    },
+    "diffuse": {
+      "uk": true,
+      "us": true
+    },
+    "discern": {
+      "uk": true,
+      "us": true
+    },
+    "emulate": {
+      "uk": true,
+      "us": true
+    },
+    "enact": {
+      "uk": true,
+      "us": false
+    },
+    "endorse": {
+      "uk": true,
+      "us": true
+    },
+    "equate": {
+      "uk": true,
+      "us": true
+    },
+    "equity": {
+      "uk": true,
+      "us": true
+    },
+    "frown": {
+      "uk": true,
+      "us": true
+    },
+    "futile": {
+      "uk": true,
+      "us": true
+    },
+    "heave": {
+      "uk": true,
+      "us": true
+    },
+    "hike": {
+      "uk": true,
+      "us": true
+    },
+    "huddle": {
+      "uk": true,
+      "us": true
+    },
+    "imprison": {
+      "uk": true,
+      "us": true
+    },
+    "insulate": {
+      "uk": true,
+      "us": true
+    },
+    "inventory": {
+      "uk": true,
+      "us": true
+    },
+    "jargon": {
+      "uk": true,
+      "us": true
+    },
+    "latitude": {
+      "uk": true,
+      "us": true
+    },
+    "layman": {
+      "uk": true,
+      "us": true
+    },
+    "manuscript": {
+      "uk": true,
+      "us": true
+    },
+    "maritime": {
+      "uk": true,
+      "us": true
+    },
+    "mobilize": {
+      "uk": true,
+      "us": true
+    },
+    "mute": {
+      "uk": true,
+      "us": true
+    },
+    "optimum": {
+      "uk": true,
+      "us": true
+    },
+    "ordeal": {
+      "uk": true,
+      "us": true
+    },
+    "pact": {
+      "uk": true,
+      "us": true
+    },
+    "pharmacy": {
+      "uk": true,
+      "us": true
+    },
+    "presume": {
+      "uk": true,
+      "us": true
+    },
+    "protocol": {
+      "uk": true,
+      "us": true
+    },
+    "pudding": {
+      "uk": true,
+      "us": true
+    },
+    "query": {
+      "uk": true,
+      "us": true
+    },
+    "ranch": {
+      "uk": true,
+      "us": true
+    },
+    "rape": {
+      "uk": true,
+      "us": true
+    },
+    "ration": {
+      "uk": true,
+      "us": true
+    },
+    "relic": {
+      "uk": true,
+      "us": true
+    },
+    "ridge": {
+      "uk": true,
+      "us": true
+    },
+    "rigor": {
+      "uk": true,
+      "us": true
+    },
+    "rust": {
+      "uk": true,
+      "us": true
+    },
+    "shrewd": {
+      "uk": true,
+      "us": true
+    },
+    "slot": {
+      "uk": true,
+      "us": true
+    },
+    "slum": {
+      "uk": true,
+      "us": true
+    },
+    "spice": {
+      "uk": true,
+      "us": true
+    },
+    "sprawl": {
+      "uk": true,
+      "us": true
+    },
+    "stance": {
+      "uk": true,
+      "us": true
+    },
+    "stark": {
+      "uk": true,
+      "us": true
+    },
+    "steward": {
+      "uk": true,
+      "us": true
+    },
+    "submerge": {
+      "uk": true,
+      "us": true
+    },
+    "suite": {
+      "uk": true,
+      "us": true
+    },
+    "tilt": {
+      "uk": true,
+      "us": true
+    },
+    "trickle": {
+      "uk": true,
+      "us": true
+    },
+    "trim": {
+      "uk": true,
+      "us": true
+    },
+    "venue": {
+      "uk": true,
+      "us": true
+    },
+    "versatile": {
+      "uk": true,
+      "us": true
+    },
+    "viable": {
+      "uk": true,
+      "us": true
+    },
+    "vow": {
+      "uk": true,
+      "us": true
+    },
+    "abide": {
+      "uk": true,
+      "us": true
+    },
+    "allot": {
+      "uk": true,
+      "us": true
+    },
+    "apt": {
+      "uk": true,
+      "us": true
+    },
+    "artifact": {
+      "uk": true,
+      "us": true
+    },
+    "assortment": {
+      "uk": true,
+      "us": true
+    },
+    "benign": {
+      "uk": true,
+      "us": true
+    },
+    "blink": {
+      "uk": true,
+      "us": true
+    },
+    "bolster": {
+      "uk": true,
+      "us": true
+    },
+    "canoe": {
+      "uk": true,
+      "us": true
+    },
+    "censor": {
+      "uk": true,
+      "us": true
+    },
+    "connotation": {
+      "uk": true,
+      "us": true
+    },
+    "crave": {
+      "uk": true,
+      "us": true
+    },
+    "crisp": {
+      "uk": true,
+      "us": true
+    },
+    "crust": {
+      "uk": true,
+      "us": true
+    },
+    "culminate": {
+      "uk": true,
+      "us": true
+    },
+    "cult": {
+      "uk": true,
+      "us": true
+    },
+    "derail": {
+      "uk": true,
+      "us": true
+    },
+    "deter": {
+      "uk": true,
+      "us": true
+    },
+    "dismantle": {
+      "uk": true,
+      "us": true
+    },
+    "dismay": {
+      "uk": true,
+      "us": true
+    },
+    "dissent": {
+      "uk": true,
+      "us": true
+    },
+    "enlist": {
+      "uk": true,
+      "us": true
+    },
+    "epic": {
+      "uk": true,
+      "us": true
+    },
+    "eradicate": {
+      "uk": true,
+      "us": true
+    },
+    "evacuate": {
+      "uk": true,
+      "us": true
+    },
+    "fabulous": {
+      "uk": true,
+      "us": true
+    },
+    "formidable": {
+      "uk": true,
+      "us": true
+    },
+    "fury": {
+      "uk": true,
+      "us": true
+    },
+    "glide": {
+      "uk": true,
+      "us": true
+    },
+    "hectic": {
+      "uk": true,
+      "us": true
+    },
+    "idol": {
+      "uk": true,
+      "us": true
+    },
+    "imminent": {
+      "uk": true,
+      "us": true
+    },
+    "indignant": {
+      "uk": true,
+      "us": true
+    },
+    "inhibit": {
+      "uk": true,
+      "us": true
+    },
+    "innumerable": {
+      "uk": true,
+      "us": true
+    },
+    "irrespective": {
+      "uk": false,
+      "us": false
+    },
+    "junction": {
+      "uk": true,
+      "us": true
+    },
+    "kidnap": {
+      "uk": true,
+      "us": true
+    },
+    "loop": {
+      "uk": true,
+      "us": true
+    },
+    "magnitude": {
+      "uk": true,
+      "us": true
+    },
+    "mercury": {
+      "uk": true,
+      "us": true
+    },
+    "missionary": {
+      "uk": true,
+      "us": true
+    },
+    "murmur": {
+      "uk": true,
+      "us": true
+    },
+    "outrage": {
+      "uk": true,
+      "us": true
+    },
+    "overflow": {
+      "uk": true,
+      "us": true
+    },
+    "patriot": {
+      "uk": true,
+      "us": true
+    },
+    "plea": {
+      "uk": true,
+      "us": true
+    },
+    "plight": {
+      "uk": true,
+      "us": true
+    },
+    "poise": {
+      "uk": true,
+      "us": true
+    },
+    "portfolio": {
+      "uk": true,
+      "us": true
+    },
+    "propaganda": {
+      "uk": true,
+      "us": true
+    },
+    "prototype": {
+      "uk": true,
+      "us": true
+    },
+    "redundant": {
+      "uk": true,
+      "us": true
+    },
+    "relentless": {
+      "uk": true,
+      "us": true
+    },
+    "reservoir": {
+      "uk": true,
+      "us": true
+    },
+    "rig": {
+      "uk": true,
+      "us": true
+    },
+    "satire": {
+      "uk": true,
+      "us": true
+    },
+    "shabby": {
+      "uk": true,
+      "us": true
+    },
+    "sneak": {
+      "uk": true,
+      "us": true
+    },
+    "spotlight": {
+      "uk": true,
+      "us": true
+    },
+    "stalk": {
+      "uk": true,
+      "us": true
+    },
+    "stern": {
+      "uk": true,
+      "us": true
+    },
+    "sturdy": {
+      "uk": true,
+      "us": true
+    },
+    "superintendent": {
+      "uk": true,
+      "us": true
+    },
+    "swamp": {
+      "uk": true,
+      "us": true
+    },
+    "symphony": {
+      "uk": true,
+      "us": true
+    },
+    "tease": {
+      "uk": true,
+      "us": true
+    },
+    "thrift": {
+      "uk": true,
+      "us": true
+    },
+    "trek": {
+      "uk": true,
+      "us": true
+    },
+    "tuck": {
+      "uk": true,
+      "us": true
+    },
+    "tug": {
+      "uk": true,
+      "us": true
+    },
+    "turmoil": {
+      "uk": true,
+      "us": true
+    },
+    "ventilate": {
+      "uk": true,
+      "us": true
+    },
+    "weary": {
+      "uk": true,
+      "us": true
+    },
+    "wrestle": {
+      "uk": true,
+      "us": true
+    },
+    "yearn": {
+      "uk": true,
+      "us": true
+    },
+    "zeal": {
+      "uk": true,
+      "us": true
+    },
+    "adversary": {
+      "uk": true,
+      "us": true
+    },
+    "airborne": {
+      "uk": true,
+      "us": true
+    },
+    "akin": {
+      "uk": true,
+      "us": true
+    },
+    "ale": {
+      "uk": true,
+      "us": true
+    },
+    "amend": {
+      "uk": true,
+      "us": true
+    },
+    "apprentice": {
+      "uk": true,
+      "us": true
+    },
+    "arc": {
+      "uk": true,
+      "us": true
+    },
+    "barn": {
+      "uk": true,
+      "us": true
+    },
+    "barren": {
+      "uk": true,
+      "us": true
+    },
+    "bilateral": {
+      "uk": true,
+      "us": true
+    },
+    "blunt": {
+      "uk": true,
+      "us": true
+    },
+    "breach": {
+      "uk": true,
+      "us": true
+    },
+    "bruise": {
+      "uk": true,
+      "us": true
+    },
+    "buzz": {
+      "uk": true,
+      "us": true
+    },
+    "calcium": {
+      "uk": true,
+      "us": true
+    },
+    "canvas": {
+      "uk": true,
+      "us": true
+    },
+    "cape": {
+      "uk": true,
+      "us": true
+    },
+    "carton": {
+      "uk": true,
+      "us": true
+    },
+    "compartment": {
+      "uk": true,
+      "us": true
+    },
+    "compassion": {
+      "uk": true,
+      "us": true
+    },
+    "conspire": {
+      "uk": true,
+      "us": true
+    },
+    "cosmetic": {
+      "uk": true,
+      "us": true
+    },
+    "counteract": {
+      "uk": true,
+      "us": true
+    },
+    "crouch": {
+      "uk": true,
+      "us": true
+    },
+    "crumble": {
+      "uk": true,
+      "us": true
+    },
+    "delicacy": {
+      "uk": true,
+      "us": true
+    },
+    "detain": {
+      "uk": true,
+      "us": true
+    },
+    "deviate": {
+      "uk": true,
+      "us": true
+    },
+    "ego": {
+      "uk": true,
+      "us": true
+    },
+    "electoral": {
+      "uk": true,
+      "us": true
+    },
+    "eloquent": {
+      "uk": true,
+      "us": true
+    },
+    "eminent": {
+      "uk": true,
+      "us": true
+    },
+    "ensue": {
+      "uk": true,
+      "us": true
+    },
+    "epoch": {
+      "uk": true,
+      "us": true
+    },
+    "fling": {
+      "uk": true,
+      "us": true
+    },
+    "foe": {
+      "uk": true,
+      "us": true
+    },
+    "friction": {
+      "uk": true,
+      "us": true
+    },
+    "fuse": {
+      "uk": true,
+      "us": true
+    },
+    "glacier": {
+      "uk": true,
+      "us": true
+    },
+    "gleam": {
+      "uk": true,
+      "us": true
+    },
+    "grim": {
+      "uk": true,
+      "us": true
+    },
+    "grope": {
+      "uk": true,
+      "us": true
+    },
+    "havoc": {
+      "uk": true,
+      "us": true
+    },
+    "hinge": {
+      "uk": true,
+      "us": true
+    },
+    "hostage": {
+      "uk": true,
+      "us": true
+    },
+    "humid": {
+      "uk": true,
+      "us": true
+    },
+    "intermittent": {
+      "uk": true,
+      "us": true
+    },
+    "jurisdiction": {
+      "uk": true,
+      "us": true
+    },
+    "leaflet": {
+      "uk": true,
+      "us": true
+    },
+    "malpractice": {
+      "uk": true,
+      "us": true
+    },
+    "meadow": {
+      "uk": true,
+      "us": true
+    },
+    "menace": {
+      "uk": true,
+      "us": true
+    },
+    "nitrogen": {
+      "uk": true,
+      "us": true
+    },
+    "onset": {
+      "uk": true,
+      "us": true
+    },
+    "orthodox": {
+      "uk": true,
+      "us": true
+    },
+    "parameter": {
+      "uk": true,
+      "us": true
+    },
+    "patron": {
+      "uk": true,
+      "us": true
+    },
+    "plumber": {
+      "uk": true,
+      "us": true
+    },
+    "porch": {
+      "uk": true,
+      "us": true
+    },
+    "potent": {
+      "uk": true,
+      "us": true
+    },
+    "pretext": {
+      "uk": true,
+      "us": true
+    },
+    "psychiatry": {
+      "uk": true,
+      "us": true
+    },
+    "rash": {
+      "uk": true,
+      "us": true
+    },
+    "remnant": {
+      "uk": true,
+      "us": true
+    },
+    "reproach": {
+      "uk": true,
+      "us": true
+    },
+    "repute": {
+      "uk": true,
+      "us": true
+    },
+    "restless": {
+      "uk": true,
+      "us": true
+    },
+    "rhetoric": {
+      "uk": true,
+      "us": true
+    },
+    "salmon": {
+      "uk": true,
+      "us": true
+    },
+    "scorn": {
+      "uk": true,
+      "us": true
+    },
+    "shorthand": {
+      "uk": true,
+      "us": true
+    },
+    "shove": {
+      "uk": true,
+      "us": true
+    },
+    "sinister": {
+      "uk": true,
+      "us": true
+    },
+    "smuggle": {
+      "uk": true,
+      "us": true
+    },
+    "statute": {
+      "uk": true,
+      "us": true
+    },
+    "stifle": {
+      "uk": true,
+      "us": true
+    },
+    "stitch": {
+      "uk": true,
+      "us": true
+    },
+    "stoop": {
+      "uk": true,
+      "us": true
+    },
+    "stubborn": {
+      "uk": true,
+      "us": true
+    },
+    "submarine": {
+      "uk": true,
+      "us": true
+    },
+    "suffice": {
+      "uk": true,
+      "us": true
+    },
+    "symposium": {
+      "uk": true,
+      "us": true
+    },
+    "terrain": {
+      "uk": true,
+      "us": true
+    },
+    "unilateral": {
+      "uk": true,
+      "us": true
+    },
+    "uranium": {
+      "uk": true,
+      "us": true
+    },
+    "urine": {
+      "uk": true,
+      "us": true
+    },
+    "vent": {
+      "uk": true,
+      "us": true
+    },
+    "vicinity": {
+      "uk": true,
+      "us": true
+    },
+    "wield": {
+      "uk": true,
+      "us": true
+    },
+    "withhold": {
+      "uk": true,
+      "us": true
+    },
+    "yacht": {
+      "uk": true,
+      "us": true
+    },
+    "yawn": {
+      "uk": true,
+      "us": true
+    },
+    "acupuncture": {
+      "uk": true,
+      "us": true
+    },
+    "afloat": {
+      "uk": true,
+      "us": true
+    },
+    "aggregate": {
+      "uk": true,
+      "us": true
+    },
+    "ail": {
+      "uk": true,
+      "us": true
+    },
+    "allergic": {
+      "uk": true,
+      "us": true
+    },
+    "ammunition": {
+      "uk": true,
+      "us": true
+    },
+    "animate": {
+      "uk": true,
+      "us": true
+    },
+    "arch": {
+      "uk": true,
+      "us": true
+    },
+    "avail": {
+      "uk": true,
+      "us": true
+    },
+    "bass": {
+      "uk": false,
+      "us": false
+    },
+    "batter": {
+      "uk": true,
+      "us": true
+    },
+    "benevolent": {
+      "uk": true,
+      "us": true
+    },
+    "beware": {
+      "uk": true,
+      "us": true
+    },
+    "blush": {
+      "uk": true,
+      "us": true
+    },
+    "bronze": {
+      "uk": true,
+      "us": true
+    },
+    "bureaucrat": {
+      "uk": true,
+      "us": true
+    },
+    "butt": {
+      "uk": true,
+      "us": true
+    },
+    "clasp": {
+      "uk": true,
+      "us": true
+    },
+    "commemorate": {
+      "uk": true,
+      "us": true
+    },
+    "complacent": {
+      "uk": true,
+      "us": true
+    },
+    "confide": {
+      "uk": true,
+      "us": true
+    },
+    "decree": {
+      "uk": true,
+      "us": true
+    },
+    "detergent": {
+      "uk": true,
+      "us": true
+    },
+    "dilute": {
+      "uk": true,
+      "us": true
+    },
+    "discreet": {
+      "uk": true,
+      "us": true
+    },
+    "dogma": {
+      "uk": true,
+      "us": true
+    },
+    "edible": {
+      "uk": true,
+      "us": true
+    },
+    "elapse": {
+      "uk": true,
+      "us": true
+    },
+    "elastic": {
+      "uk": true,
+      "us": true
+    },
+    "escalate": {
+      "uk": true,
+      "us": true
+    },
+    "escort": {
+      "uk": true,
+      "us": true
+    },
+    "exquisite": {
+      "uk": true,
+      "us": true
+    },
+    "feast": {
+      "uk": true,
+      "us": true
+    },
+    "flare": {
+      "uk": true,
+      "us": true
+    },
+    "flutter": {
+      "uk": true,
+      "us": true
+    },
+    "foil": {
+      "uk": true,
+      "us": true
+    },
+    "foretell": {
+      "uk": true,
+      "us": true
+    },
+    "fort": {
+      "uk": true,
+      "us": true
+    },
+    "fortnight": {
+      "uk": true,
+      "us": true
+    },
+    "gauge": {
+      "uk": true,
+      "us": true
+    },
+    "herald": {
+      "uk": true,
+      "us": true
+    },
+    "herb": {
+      "uk": true,
+      "us": true
+    },
+    "hoist": {
+      "uk": true,
+      "us": true
+    },
+    "hose": {
+      "uk": true,
+      "us": true
+    },
+    "humiliate": {
+      "uk": true,
+      "us": true
+    },
+    "hurl": {
+      "uk": true,
+      "us": true
+    },
+    "icon": {
+      "uk": true,
+      "us": true
+    },
+    "intelligible": {
+      "uk": true,
+      "us": true
+    },
+    "jerk": {
+      "uk": true,
+      "us": true
+    },
+    "lad": {
+      "uk": true,
+      "us": true
+    },
+    "liner": {
+      "uk": true,
+      "us": true
+    },
+    "lubricate": {
+      "uk": true,
+      "us": true
+    },
+    "mansion": {
+      "uk": true,
+      "us": true
+    },
+    "marble": {
+      "uk": true,
+      "us": true
+    },
+    "massacre": {
+      "uk": true,
+      "us": true
+    },
+    "melody": {
+      "uk": true,
+      "us": true
+    },
+    "monotony": {
+      "uk": true,
+      "us": true
+    },
+    "mortal": {
+      "uk": true,
+      "us": true
+    },
+    "noteworthy": {
+      "uk": true,
+      "us": true
+    },
+    "notwithstanding": {
+      "uk": true,
+      "us": true
+    },
+    "overhaul": {
+      "uk": true,
+      "us": true
+    },
+    "owl": {
+      "uk": true,
+      "us": true
+    },
+    "parachute": {
+      "uk": true,
+      "us": true
+    },
+    "paradigm": {
+      "uk": true,
+      "us": true
+    },
+    "partition": {
+      "uk": true,
+      "us": true
+    },
+    "pastry": {
+      "uk": true,
+      "us": true
+    },
+    "pedal": {
+      "uk": true,
+      "us": true
+    },
+    "pendulum": {
+      "uk": true,
+      "us": true
+    },
+    "peninsula": {
+      "uk": true,
+      "us": true
+    },
+    "perch": {
+      "uk": true,
+      "us": true
+    },
+    "petition": {
+      "uk": true,
+      "us": true
+    },
+    "plateau": {
+      "uk": true,
+      "us": true
+    },
+    "plaza": {
+      "uk": true,
+      "us": true
+    },
+    "preoccupy": {
+      "uk": true,
+      "us": true
+    },
+    "prerequisite": {
+      "uk": true,
+      "us": true
+    },
+    "propagate": {
+      "uk": true,
+      "us": true
+    },
+    "recede": {
+      "uk": true,
+      "us": true
+    },
+    "reciprocal": {
+      "uk": true,
+      "us": true
+    },
+    "rejoice": {
+      "uk": true,
+      "us": true
+    },
+    "renown": {
+      "uk": true,
+      "us": true
+    },
+    "retrospect": {
+      "uk": true,
+      "us": true
+    },
+    "saddle": {
+      "uk": true,
+      "us": true
+    },
+    "salvation": {
+      "uk": true,
+      "us": true
+    },
+    "sanitation": {
+      "uk": true,
+      "us": true
+    },
+    "scramble": {
+      "uk": true,
+      "us": true
+    },
+    "seduce": {
+      "uk": true,
+      "us": true
+    },
+    "shaft": {
+      "uk": true,
+      "us": true
+    },
+    "slam": {
+      "uk": true,
+      "us": true
+    },
+    "solicit": {
+      "uk": true,
+      "us": true
+    },
+    "solo": {
+      "uk": true,
+      "us": true
+    },
+    "stagnate": {
+      "uk": true,
+      "us": true
+    },
+    "stigma": {
+      "uk": true,
+      "us": true
+    },
+    "strangle": {
+      "uk": true,
+      "us": true
+    },
+    "stun": {
+      "uk": true,
+      "us": true
+    },
+    "synthesis": {
+      "uk": true,
+      "us": true
+    },
+    "tan": {
+      "uk": true,
+      "us": true
+    },
+    "tariff": {
+      "uk": true,
+      "us": true
+    },
+    "thermal": {
+      "uk": true,
+      "us": true
+    },
+    "throne": {
+      "uk": true,
+      "us": true
+    },
+    "timid": {
+      "uk": true,
+      "us": true
+    },
+    "tread": {
+      "uk": true,
+      "us": true
+    },
+    "trophy": {
+      "uk": true,
+      "us": true
+    },
+    "velocity": {
+      "uk": true,
+      "us": true
+    },
+    "voucher": {
+      "uk": true,
+      "us": true
+    },
+    "warranty": {
+      "uk": true,
+      "us": true
+    },
+    "wedge": {
+      "uk": true,
+      "us": true
+    },
+    "wholesome": {
+      "uk": true,
+      "us": true
+    },
+    "abort": {
+      "uk": true,
+      "us": true
+    },
+    "adjacent": {
+      "uk": true,
+      "us": true
+    },
+    "affix": {
+      "uk": true,
+      "us": true
+    },
+    "alloy": {
+      "uk": true,
+      "us": true
+    },
+    "allure": {
+      "uk": true,
+      "us": true
+    },
+    "antenna": {
+      "uk": true,
+      "us": true
+    },
+    "appease": {
+      "uk": true,
+      "us": true
+    },
+    "ardent": {
+      "uk": true,
+      "us": true
+    },
+    "arena": {
+      "uk": true,
+      "us": true
+    },
+    "artery": {
+      "uk": true,
+      "us": true
+    },
+    "asylum": {
+      "uk": true,
+      "us": true
+    },
+    "atlas": {
+      "uk": true,
+      "us": true
+    },
+    "beckon": {
+      "uk": true,
+      "us": true
+    },
+    "bewilder": {
+      "uk": true,
+      "us": true
+    },
+    "bibliography": {
+      "uk": true,
+      "us": true
+    },
+    "blackmail": {
+      "uk": true,
+      "us": true
+    },
+    "bluff": {
+      "uk": true,
+      "us": true
+    },
+    "cannon": {
+      "uk": true,
+      "us": true
+    },
+    "capsule": {
+      "uk": true,
+      "us": true
+    },
+    "cardinal": {
+      "uk": true,
+      "us": true
+    },
+    "choir": {
+      "uk": true,
+      "us": true
+    },
+    "cleanse": {
+      "uk": true,
+      "us": true
+    },
+    "clergy": {
+      "uk": true,
+      "us": true
+    },
+    "cloak": {
+      "uk": true,
+      "us": true
+    },
+    "clog": {
+      "uk": true,
+      "us": true
+    },
+    "clutch": {
+      "uk": true,
+      "us": true
+    },
+    "confederation": {
+      "uk": true,
+      "us": true
+    },
+    "configuration": {
+      "uk": true,
+      "us": true
+    },
+    "contagious": {
+      "uk": true,
+      "us": true
+    },
+    "convoy": {
+      "uk": true,
+      "us": true
+    },
+    "cork": {
+      "uk": true,
+      "us": true
+    },
+    "counterfeit": {
+      "uk": true,
+      "us": true
+    },
+    "crate": {
+      "uk": true,
+      "us": true
+    },
+    "crow": {
+      "uk": true,
+      "us": true
+    },
+    "dart": {
+      "uk": true,
+      "us": true
+    },
+    "debut": {
+      "uk": true,
+      "us": true
+    },
+    "denounce": {
+      "uk": true,
+      "us": true
+    },
+    "deplore": {
+      "uk": true,
+      "us": true
+    },
+    "deport": {
+      "uk": true,
+      "us": true
+    },
+    "dispense": {
+      "uk": true,
+      "us": true
+    },
+    "dodge": {
+      "uk": true,
+      "us": true
+    },
+    "dough": {
+      "uk": true,
+      "us": true
+    },
+    "downgrade": {
+      "uk": true,
+      "us": true
+    },
+    "errand": {
+      "uk": true,
+      "us": true
+    },
+    "exposition": {
+      "uk": true,
+      "us": true
+    },
+    "fabricate": {
+      "uk": true,
+      "us": true
+    },
+    "fascist": {
+      "uk": true,
+      "us": true
+    },
+    "foam": {
+      "uk": true,
+      "us": true
+    },
+    "harass": {
+      "uk": true,
+      "us": true
+    },
+    "hibernate": {
+      "uk": true,
+      "us": true
+    },
+    "hive": {
+      "uk": true,
+      "us": true
+    },
+    "humane": {
+      "uk": true,
+      "us": true
+    },
+    "hypocrisy": {
+      "uk": true,
+      "us": true
+    },
+    "incumbent": {
+      "uk": true,
+      "us": true
+    },
+    "indebted": {
+      "uk": true,
+      "us": true
+    },
+    "infringe": {
+      "uk": true,
+      "us": true
+    },
+    "invert": {
+      "uk": true,
+      "us": true
+    },
+    "isle": {
+      "uk": true,
+      "us": true
+    },
+    "jolly": {
+      "uk": true,
+      "us": true
+    },
+    "judicial": {
+      "uk": true,
+      "us": true
+    },
+    "lenient": {
+      "uk": true,
+      "us": true
+    },
+    "luminous": {
+      "uk": true,
+      "us": true
+    },
+    "malignant": {
+      "uk": true,
+      "us": true
+    },
+    "maternal": {
+      "uk": true,
+      "us": true
+    },
+    "mint": {
+      "uk": true,
+      "us": true
+    },
+    "mourn": {
+      "uk": true,
+      "us": true
+    },
+    "numb": {
+      "uk": true,
+      "us": true
+    },
+    "obstruct": {
+      "uk": true,
+      "us": true
+    },
+    "opaque": {
+      "uk": true,
+      "us": true
+    },
+    "outlaw": {
+      "uk": true,
+      "us": true
+    },
+    "oxide": {
+      "uk": true,
+      "us": true
+    },
+    "panorama": {
+      "uk": true,
+      "us": true
+    },
+    "parole": {
+      "uk": true,
+      "us": true
+    },
+    "partisan": {
+      "uk": true,
+      "us": true
+    },
+    "pathetic": {
+      "uk": true,
+      "us": true
+    },
+    "peck": {
+      "uk": true,
+      "us": true
+    },
+    "peel": {
+      "uk": true,
+      "us": true
+    },
+    "perfume": {
+      "uk": true,
+      "us": true
+    },
+    "predominate": {
+      "uk": true,
+      "us": true
+    },
+    "pumpkin": {
+      "uk": true,
+      "us": true
+    },
+    "repertoire": {
+      "uk": true,
+      "us": true
+    },
+    "repress": {
+      "uk": true,
+      "us": true
+    },
+    "retort": {
+      "uk": true,
+      "us": true
+    },
+    "shepherd": {
+      "uk": true,
+      "us": true
+    },
+    "showcase": {
+      "uk": true,
+      "us": true
+    },
+    "skull": {
+      "uk": true,
+      "us": true
+    },
+    "slaughter": {
+      "uk": true,
+      "us": true
+    },
+    "socket": {
+      "uk": true,
+      "us": true
+    },
+    "soothe": {
+      "uk": true,
+      "us": true
+    },
+    "spaghetti": {
+      "uk": true,
+      "us": true
+    },
+    "spiral": {
+      "uk": true,
+      "us": true
+    },
+    "stab": {
+      "uk": true,
+      "us": true
+    },
+    "stammer": {
+      "uk": true,
+      "us": true
+    },
+    "stationery": {
+      "uk": true,
+      "us": true
+    },
+    "stipulate": {
+      "uk": true,
+      "us": true
+    },
+    "sulfur": {
+      "uk": true,
+      "us": true
+    },
+    "syndicate": {
+      "uk": true,
+      "us": true
+    },
+    "terrace": {
+      "uk": true,
+      "us": true
+    },
+    "tertiary": {
+      "uk": true,
+      "us": true
+    },
+    "tract": {
+      "uk": true,
+      "us": true
+    },
+    "trauma": {
+      "uk": true,
+      "us": true
+    },
+    "trench": {
+      "uk": true,
+      "us": true
+    },
+    "tribune": {
+      "uk": true,
+      "us": true
+    },
+    "turnout": {
+      "uk": true,
+      "us": true
+    },
+    "unanimous": {
+      "uk": true,
+      "us": true
+    },
+    "unleash": {
+      "uk": true,
+      "us": true
+    },
+    "vogue": {
+      "uk": true,
+      "us": true
+    },
+    "wither": {
+      "uk": true,
+      "us": true
+    },
+    "zip": {
+      "uk": true,
+      "us": true
+    },
+    "abreast": {
+      "uk": true,
+      "us": true
+    },
+    "adore": {
+      "uk": true,
+      "us": true
+    },
+    "agitate": {
+      "uk": true,
+      "us": true
+    },
+    "allude": {
+      "uk": true,
+      "us": true
+    },
+    "amass": {
+      "uk": true,
+      "us": true
+    },
+    "amiable": {
+      "uk": true,
+      "us": true
+    },
+    "anguish": {
+      "uk": true,
+      "us": true
+    },
+    "annex": {
+      "uk": true,
+      "us": true
+    },
+    "antonym": {
+      "uk": true,
+      "us": true
+    },
+    "appal": {
+      "uk": true,
+      "us": true
+    },
+    "appendix": {
+      "uk": true,
+      "us": true
+    },
+    "appraise": {
+      "uk": true,
+      "us": true
+    },
+    "assassinate": {
+      "uk": true,
+      "us": true
+    },
+    "astray": {
+      "uk": true,
+      "us": true
+    },
+    "barge": {
+      "uk": true,
+      "us": true
+    },
+    "beset": {
+      "uk": true,
+      "us": true
+    },
+    "bleach": {
+      "uk": true,
+      "us": true
+    },
+    "bloc": {
+      "uk": true,
+      "us": true
+    },
+    "brigade": {
+      "uk": true,
+      "us": true
+    },
+    "brood": {
+      "uk": true,
+      "us": true
+    },
+    "caravan": {
+      "uk": true,
+      "us": true
+    },
+    "cavity": {
+      "uk": true,
+      "us": true
+    },
+    "cemetery": {
+      "uk": true,
+      "us": true
+    },
+    "ceramic": {
+      "uk": true,
+      "us": true
+    },
+    "chord": {
+      "uk": true,
+      "us": true
+    },
+    "clamp": {
+      "uk": true,
+      "us": true
+    },
+    "clearance": {
+      "uk": true,
+      "us": true
+    },
+    "clearing": {
+      "uk": true,
+      "us": true
+    },
+    "coconut": {
+      "uk": true,
+      "us": true
+    },
+    "comet": {
+      "uk": true,
+      "us": true
+    },
+    "complexion": {
+      "uk": true,
+      "us": true
+    },
+    "composite": {
+      "uk": true,
+      "us": true
+    },
+    "conceit": {
+      "uk": true,
+      "us": true
+    },
+    "condolence": {
+      "uk": true,
+      "us": true
+    },
+    "congregate": {
+      "uk": true,
+      "us": true
+    },
+    "consulate": {
+      "uk": true,
+      "us": true
+    },
+    "cordial": {
+      "uk": true,
+      "us": true
+    },
+    "cosmopolitan": {
+      "uk": true,
+      "us": true
+    },
+    "deduct": {
+      "uk": true,
+      "us": true
+    },
+    "degenerate": {
+      "uk": true,
+      "us": true
+    },
+    "deregulate": {
+      "uk": true,
+      "us": true
+    },
+    "detriment": {
+      "uk": true,
+      "us": true
+    },
+    "devour": {
+      "uk": true,
+      "us": true
+    },
+    "disarm": {
+      "uk": true,
+      "us": true
+    },
+    "dissertation": {
+      "uk": true,
+      "us": true
+    },
+    "eclipse": {
+      "uk": true,
+      "us": true
+    },
+    "emancipate": {
+      "uk": true,
+      "us": true
+    },
+    "embargo": {
+      "uk": true,
+      "us": true
+    },
+    "entrust": {
+      "uk": true,
+      "us": true
+    },
+    "envelop": {
+      "uk": true,
+      "us": true
+    },
+    "equator": {
+      "uk": true,
+      "us": true
+    },
+    "esthetic": {
+      "uk": true,
+      "us": true
+    },
+    "flirt": {
+      "uk": true,
+      "us": true
+    },
+    "folklore": {
+      "uk": true,
+      "us": true
+    },
+    "fortify": {
+      "uk": true,
+      "us": true
+    },
+    "fringe": {
+      "uk": true,
+      "us": true
+    },
+    "fusion": {
+      "uk": true,
+      "us": true
+    },
+    "garlic": {
+      "uk": true,
+      "us": true
+    },
+    "giggle": {
+      "uk": true,
+      "us": true
+    },
+    "gland": {
+      "uk": true,
+      "us": true
+    },
+    "gorge": {
+      "uk": true,
+      "us": true
+    },
+    "grill": {
+      "uk": true,
+      "us": true
+    },
+    "henceforth": {
+      "uk": true,
+      "us": true
+    },
+    "idiot": {
+      "uk": true,
+      "us": true
+    },
+    "inaugurate": {
+      "uk": true,
+      "us": true
+    },
+    "intercourse": {
+      "uk": true,
+      "us": true
+    },
+    "interim": {
+      "uk": true,
+      "us": true
+    },
+    "ivory": {
+      "uk": true,
+      "us": true
+    },
+    "jockey": {
+      "uk": true,
+      "us": true
+    },
+    "judiciary": {
+      "uk": true,
+      "us": true
+    },
+    "knob": {
+      "uk": true,
+      "us": true
+    },
+    "lavish": {
+      "uk": true,
+      "us": true
+    },
+    "longitude": {
+      "uk": true,
+      "us": true
+    },
+    "lyric": {
+      "uk": true,
+      "us": true
+    },
+    "malice": {
+      "uk": true,
+      "us": true
+    },
+    "martyr": {
+      "uk": true,
+      "us": true
+    },
+    "militant": {
+      "uk": true,
+      "us": true
+    },
+    "mosquito": {
+      "uk": true,
+      "us": true
+    },
+    "mow": {
+      "uk": true,
+      "us": true
+    },
+    "multilateral": {
+      "uk": true,
+      "us": true
+    },
+    "mutter": {
+      "uk": true,
+      "us": true
+    },
+    "negligent": {
+      "uk": true,
+      "us": true
+    },
+    "oath": {
+      "uk": true,
+      "us": true
+    },
+    "observatory": {
+      "uk": true,
+      "us": true
+    },
+    "parrot": {
+      "uk": true,
+      "us": true
+    },
+    "passerby": {
+      "uk": false,
+      "us": false
+    },
+    "peddle": {
+      "uk": true,
+      "us": true
+    },
+    "porcelain": {
+      "uk": true,
+      "us": true
+    },
+    "porridge": {
+      "uk": true,
+      "us": true
+    },
+    "prop": {
+      "uk": true,
+      "us": true
+    },
+    "radioactive": {
+      "uk": true,
+      "us": true
+    },
+    "reel": {
+      "uk": true,
+      "us": true
+    },
+    "relish": {
+      "uk": true,
+      "us": true
+    },
+    "reminiscent": {
+      "uk": true,
+      "us": true
+    },
+    "ruthless": {
+      "uk": true,
+      "us": true
+    },
+    "salon": {
+      "uk": true,
+      "us": true
+    },
+    "sarcasm": {
+      "uk": true,
+      "us": true
+    },
+    "scrub": {
+      "uk": true,
+      "us": true
+    },
+    "secular": {
+      "uk": true,
+      "us": true
+    },
+    "shred": {
+      "uk": true,
+      "us": true
+    },
+    "snob": {
+      "uk": true,
+      "us": true
+    },
+    "sodium": {
+      "uk": true,
+      "us": true
+    },
+    "squad": {
+      "uk": true,
+      "us": true
+    },
+    "stagger": {
+      "uk": true,
+      "us": true
+    },
+    "static": {
+      "uk": true,
+      "us": true
+    },
+    "stout": {
+      "uk": true,
+      "us": true
+    },
+    "streak": {
+      "uk": true,
+      "us": true
+    },
+    "streamline": {
+      "uk": true,
+      "us": true
+    },
+    "stump": {
+      "uk": true,
+      "us": true
+    },
+    "symmetry": {
+      "uk": true,
+      "us": true
+    },
+    "tack": {
+      "uk": true,
+      "us": true
+    },
+    "tempo": {
+      "uk": true,
+      "us": true
+    },
+    "temporal": {
+      "uk": true,
+      "us": true
+    },
+    "tickle": {
+      "uk": true,
+      "us": true
+    },
+    "tornado": {
+      "uk": true,
+      "us": true
+    },
+    "tub": {
+      "uk": true,
+      "us": true
+    },
+    "valve": {
+      "uk": true,
+      "us": true
+    },
+    "vest": {
+      "uk": true,
+      "us": true
+    },
+    "vibrate": {
+      "uk": true,
+      "us": true
+    },
+    "volatile": {
+      "uk": true,
+      "us": true
+    },
+    "watt": {
+      "uk": true,
+      "us": true
+    },
+    "whirl": {
+      "uk": true,
+      "us": true
+    },
+    "witch": {
+      "uk": true,
+      "us": true
+    },
+    "wrench": {
+      "uk": true,
+      "us": true
+    },
+    "contingent": {
+      "uk": true,
+      "us": true
+    },
+    "encyclopedia": {
+      "uk": true,
+      "us": true
+    },
+    "abbreviation": {
+      "uk": true,
+      "us": true
+    },
+    "aide": {
+      "uk": true,
+      "us": true
+    },
+    "almighty": {
+      "uk": true,
+      "us": true
+    },
+    "aloft": {
+      "uk": true,
+      "us": true
+    },
+    "analogue": {
+      "uk": true,
+      "us": true
+    },
+    "antagonism": {
+      "uk": true,
+      "us": true
+    },
+    "apron": {
+      "uk": true,
+      "us": true
+    },
+    "arbitrate": {
+      "uk": true,
+      "us": true
+    },
+    "armor": {
+      "uk": true,
+      "us": true
+    },
+    "artillery": {
+      "uk": true,
+      "us": true
+    },
+    "assorted": {
+      "uk": true,
+      "us": true
+    },
+    "atrocity": {
+      "uk": true,
+      "us": true
+    },
+    "baffle": {
+      "uk": true,
+      "us": true
+    },
+    "barometer": {
+      "uk": true,
+      "us": true
+    },
+    "barracks": {
+      "uk": true,
+      "us": true
+    },
+    "bead": {
+      "uk": true,
+      "us": true
+    },
+    "beak": {
+      "uk": true,
+      "us": true
+    },
+    "beetle": {
+      "uk": true,
+      "us": true
+    },
+    "besiege": {
+      "uk": false,
+      "us": true
+    },
+    "binoculars": {
+      "uk": true,
+      "us": true
+    },
+    "botany": {
+      "uk": true,
+      "us": true
+    },
+    "bouquet": {
+      "uk": true,
+      "us": true
+    },
+    "bout": {
+      "uk": true,
+      "us": true
+    },
+    "brace": {
+      "uk": true,
+      "us": true
+    },
+    "Buddhism": {
+      "uk": true,
+      "us": true
+    },
+    "buffer": {
+      "uk": true,
+      "us": true
+    },
+    "caption": {
+      "uk": true,
+      "us": true
+    },
+    "Catholic": {
+      "uk": true,
+      "us": true
+    },
+    "cauliflower": {
+      "uk": true,
+      "us": true
+    },
+    "chant": {
+      "uk": true,
+      "us": true
+    },
+    "clench": {
+      "uk": true,
+      "us": true
+    },
+    "cockpit": {
+      "uk": true,
+      "us": true
+    },
+    "coexist": {
+      "uk": true,
+      "us": true
+    },
+    "colonel": {
+      "uk": true,
+      "us": true
+    },
+    "concurrent": {
+      "uk": true,
+      "us": true
+    },
+    "corporal": {
+      "uk": true,
+      "us": true
+    },
+    "corpse": {
+      "uk": true,
+      "us": true
+    },
+    "corrode": {
+      "uk": true,
+      "us": true
+    },
+    "coup": {
+      "uk": true,
+      "us": true
+    },
+    "crackdown": {
+      "uk": true,
+      "us": true
+    },
+    "cradle": {
+      "uk": true,
+      "us": true
+    },
+    "cub": {
+      "uk": true,
+      "us": true
+    },
+    "cunning": {
+      "uk": true,
+      "us": true
+    },
+    "curfew": {
+      "uk": true,
+      "us": true
+    },
+    "curtail": {
+      "uk": true,
+      "us": true
+    },
+    "cylinder": {
+      "uk": true,
+      "us": true
+    },
+    "deadlock": {
+      "uk": true,
+      "us": true
+    },
+    "decimal": {
+      "uk": true,
+      "us": true
+    },
+    "delude": {
+      "uk": true,
+      "us": true
+    },
+    "depreciate": {
+      "uk": true,
+      "us": true
+    },
+    "desolate": {
+      "uk": true,
+      "us": true
+    },
+    "discord": {
+      "uk": true,
+      "us": true
+    },
+    "dissident": {
+      "uk": true,
+      "us": true
+    },
+    "distill": {
+      "uk": true,
+      "us": true
+    },
+    "dressing": {
+      "uk": true,
+      "us": true
+    },
+    "Easter": {
+      "uk": true,
+      "us": true
+    },
+    "embroidery": {
+      "uk": true,
+      "us": true
+    },
+    "envoy": {
+      "uk": true,
+      "us": true
+    },
+    "exponent": {
+      "uk": true,
+      "us": true
+    },
+    "faction": {
+      "uk": true,
+      "us": true
+    },
+    "flank": {
+      "uk": true,
+      "us": true
+    },
+    "forfeit": {
+      "uk": true,
+      "us": true
+    },
+    "fragrant": {
+      "uk": true,
+      "us": true
+    },
+    "franchise": {
+      "uk": true,
+      "us": true
+    },
+    "glamor": {
+      "uk": true,
+      "us": true
+    },
+    "glossary": {
+      "uk": true,
+      "us": true
+    },
+    "gospel": {
+      "uk": true,
+      "us": true
+    },
+    "grease": {
+      "uk": true,
+      "us": true
+    },
+    "groove": {
+      "uk": true,
+      "us": true
+    },
+    "hound": {
+      "uk": true,
+      "us": true
+    },
+    "howl": {
+      "uk": true,
+      "us": true
+    },
+    "hurdle": {
+      "uk": true,
+      "us": true
+    },
+    "hysterical": {
+      "uk": true,
+      "us": true
+    },
+    "illicit": {
+      "uk": true,
+      "us": true
+    },
+    "impromptu": {
+      "uk": true,
+      "us": true
+    },
+    "indict": {
+      "uk": true,
+      "us": true
+    },
+    "inflict": {
+      "uk": true,
+      "us": true
+    },
+    "inmate": {
+      "uk": true,
+      "us": true
+    },
+    "interrogate": {
+      "uk": true,
+      "us": true
+    },
+    "jelly": {
+      "uk": true,
+      "us": true
+    },
+    "lash": {
+      "uk": true,
+      "us": true
+    },
+    "lesbian": {
+      "uk": true,
+      "us": true
+    },
+    "lieutenant": {
+      "uk": true,
+      "us": true
+    },
+    "lime": {
+      "uk": true,
+      "us": true
+    },
+    "limelight": {
+      "uk": true,
+      "us": true
+    },
+    "linen": {
+      "uk": true,
+      "us": true
+    },
+    "lipstick": {
+      "uk": true,
+      "us": true
+    },
+    "locomotive": {
+      "uk": true,
+      "us": true
+    },
+    "logistics": {
+      "uk": true,
+      "us": true
+    },
+    "loot": {
+      "uk": true,
+      "us": true
+    },
+    "lotion": {
+      "uk": true,
+      "us": true
+    },
+    "magistrate": {
+      "uk": true,
+      "us": true
+    },
+    "majesty": {
+      "uk": true,
+      "us": true
+    },
+    "maneuver": {
+      "uk": true,
+      "us": true
+    },
+    "meticulous": {
+      "uk": true,
+      "us": true
+    },
+    "midwife": {
+      "uk": true,
+      "us": true
+    },
+    "militia": {
+      "uk": true,
+      "us": true
+    },
+    "nil": {
+      "uk": true,
+      "us": true
+    },
+    "oar": {
+      "uk": true,
+      "us": true
+    },
+    "obscene": {
+      "uk": true,
+      "us": true
+    },
+    "override": {
+      "uk": true,
+      "us": true
+    },
+    "overt": {
+      "uk": true,
+      "us": true
+    },
+    "paralyze": {
+      "uk": false,
+      "us": true
+    },
+    "parasite": {
+      "uk": true,
+      "us": true
+    },
+    "parish": {
+      "uk": true,
+      "us": true
+    },
+    "peep": {
+      "uk": true,
+      "us": true
+    },
+    "peg": {
+      "uk": true,
+      "us": true
+    },
+    "pending": {
+      "uk": true,
+      "us": true
+    },
+    "persecute": {
+      "uk": true,
+      "us": true
+    },
+    "plaintiff": {
+      "uk": true,
+      "us": true
+    },
+    "plumbing": {
+      "uk": true,
+      "us": true
+    },
+    "polytechnic": {
+      "uk": true,
+      "us": true
+    },
+    "proximate": {
+      "uk": true,
+      "us": true
+    },
+    "quart": {
+      "uk": true,
+      "us": true
+    },
+    "quiver": {
+      "uk": true,
+      "us": true
+    },
+    "referendum": {
+      "uk": true,
+      "us": true
+    },
+    "regiment": {
+      "uk": true,
+      "us": true
+    },
+    "rehabilitate": {
+      "uk": true,
+      "us": true
+    },
+    "reshuffle": {
+      "uk": true,
+      "us": true
+    },
+    "retaliate": {
+      "uk": true,
+      "us": true
+    },
+    "retarded": {
+      "uk": true,
+      "us": true
+    },
+    "rim": {
+      "uk": true,
+      "us": true
+    },
+    "salute": {
+      "uk": true,
+      "us": true
+    },
+    "sergeant": {
+      "uk": true,
+      "us": true
+    },
+    "serial": {
+      "uk": true,
+      "us": true
+    },
+    "shipyard": {
+      "uk": true,
+      "us": true
+    },
+    "shrub": {
+      "uk": true,
+      "us": true
+    },
+    "sniff": {
+      "uk": true,
+      "us": true
+    },
+    "specialty": {
+      "uk": true,
+      "us": true
+    },
+    "spine": {
+      "uk": true,
+      "us": true
+    },
+    "sponge": {
+      "uk": true,
+      "us": true
+    },
+    "sprinkle": {
+      "uk": true,
+      "us": true
+    },
+    "standby": {
+      "uk": true,
+      "us": true
+    },
+    "strait": {
+      "uk": true,
+      "us": true
+    },
+    "stray": {
+      "uk": true,
+      "us": true
+    },
+    "tact": {
+      "uk": true,
+      "us": true
+    },
+    "tanker": {
+      "uk": true,
+      "us": true
+    },
+    "thigh": {
+      "uk": true,
+      "us": true
+    },
+    "thorn": {
+      "uk": true,
+      "us": true
+    },
+    "topple": {
+      "uk": true,
+      "us": true
+    },
+    "tranquil": {
+      "uk": true,
+      "us": true
+    },
+    "petrochemical": {
+      "uk": true,
+      "us": true
+    },
+    "uprising": {
+      "uk": true,
+      "us": true
+    },
+    "vein": {
+      "uk": true,
+      "us": true
+    },
+    "velvet": {
+      "uk": true,
+      "us": true
+    },
+    "waive": {
+      "uk": true,
+      "us": true
+    },
+    "wharf": {
+      "uk": true,
+      "us": true
+    },
+    "whereabouts": {
+      "uk": true,
+      "us": true
+    },
+    "wicked": {
+      "uk": true,
+      "us": true
+    },
+    "wink": {
+      "uk": true,
+      "us": true
+    },
+    "wretched": {
+      "uk": true,
+      "us": true
+    },
+    "zigzag": {
+      "uk": true,
+      "us": true
+    },
+    "zoom": {
+      "uk": true,
+      "us": true
+    }
+  }
+}

@@ -67,6 +67,14 @@ class App:
         self.fav_current: dict | None = None
         self.quiz: dict | None = None
         self.quiz_stats = {"correct": 0, "wrong": 0, "total": 0}
+        self.study_scope = self.prog["settings"].get("study_scope", "auto")
+        if self.study_scope not in ("auto", "today", "yesterday", "learned", "all"):
+            self.study_scope = "auto"
+        self.quiz_scope = self.prog["settings"].get("quiz_scope", "all")
+        if self.quiz_scope not in ("today", "all"):
+            self.quiz_scope = "all"
+        self.session_source = "auto"
+        self.session_scope = "auto"
         self._wrap_width = 0
         self.accent = self.prog["settings"].get("accent", "us")
         if self.accent not in audio.ACCENTS:
@@ -80,7 +88,9 @@ class App:
         self._bind_keys()
 
         self.show_page("study")
-        self.start_session("auto")
+        self._refresh_scope_buttons()
+        self._refresh_quiz_scope_buttons()
+        self.start_session("auto" if self.study_scope == "auto" else "scope")
 
     # ------------------------------------------------------------------ setup
     def _setup_fonts(self):
@@ -102,6 +112,12 @@ class App:
         self.f_title = (ui, 17, "bold")
         self.f_stat = (ui, 26, "bold")
         self.f_score = (ui, 12)
+        self.f_sense = (ui, 12)
+        self.f_sense_pos = (ui, 11, "bold")
+        self.f_sense_head = (ui, 10, "bold")
+        self.f_form = (ui, 11)
+        self.f_form_label = (ui, 10)
+        self.f_scope = (ui, 10, "bold")
 
     def _setup_window(self):
         self.root.title("CET-6 六级词汇复习")
@@ -155,8 +171,10 @@ class App:
         for k, btn in self.nav.items():
             btn.configure(bg=ACCENT if k == key else BG, fg="#ffffff" if k == key else MUTED)
         if key == "study":
+            self._refresh_scope_buttons()
             self.refresh_study_status()
         elif key == "quiz":
+            self._refresh_quiz_scope_buttons()
             if self.quiz is None:
                 self.quiz_next()
         elif key == "favorites":
@@ -191,7 +209,7 @@ class App:
     def _build_study_page(self):
         page = tk.Frame(self.body, bg=BG)
         page.grid_columnconfigure(0, weight=1)
-        page.grid_rowconfigure(1, weight=1)
+        page.grid_rowconfigure(2, weight=1)
 
         status = tk.Frame(page, bg=BG)
         status.grid(row=0, column=0, sticky="ew", pady=(0, 8))
@@ -211,8 +229,21 @@ class App:
         self.lbl_remain = tk.Label(status_right, text="", bg=BG, fg=MUTED, font=self.f_small)
         self.lbl_remain.pack(side="right", padx=(0, 10))
 
+        scope_bar = tk.Frame(page, bg=BG)
+        scope_bar.grid(row=1, column=0, sticky="ew", pady=(0, 10))
+        tk.Label(scope_bar, text="复习范围", bg=BG, fg=MUTED, font=self.f_small).pack(side="left", padx=(0, 8))
+        self.scope_buttons: dict[str, tk.Button] = {}
+        for scope_key, scope_label in (
+            ("auto", "自动计划"), ("today", "当日"), ("yesterday", "昨日"), ("learned", "所学"), ("all", "全部"),
+        ):
+            btn = flat_button(scope_bar, scope_label,
+                              command=lambda k=scope_key: self.change_study_scope(k),
+                              bg=CARD2, fg=MUTED, hover=CARD3, font=self.f_scope, padx=12, pady=4)
+            btn.pack(side="left", padx=(0, 4))
+            self.scope_buttons[scope_key] = btn
+
         card = tk.Frame(page, bg=CARD, highlightbackground=BORDER, highlightthickness=1)
-        card.grid(row=1, column=0, sticky="nsew")
+        card.grid(row=2, column=0, sticky="nsew")
         card.pack_propagate(False)
         self.study_card = card
 
@@ -237,6 +268,23 @@ class App:
         self.lbl_def = tk.Label(self.back_frame, text="", bg=CARD, fg=FG, font=self.f_def,
                                 justify="left", anchor="w", wraplength=760)
         self.lbl_def.pack(anchor="w", fill="x")
+
+        self.senses_wrap = tk.Frame(self.back_frame, bg=CARD)
+        self.senses_text = tk.Text(
+            self.senses_wrap, height=5, bg=CARD, fg=FG, font=self.f_sense,
+            wrap="word", bd=0, highlightthickness=0, padx=0, pady=0,
+            insertbackground=CARD, selectbackground=CARD3, takefocus=0,
+        )
+        self.senses_text.pack(side="left", fill="both", expand=True)
+        senses_sb = tk.Scrollbar(self.senses_wrap, command=self.senses_text.yview, bg=CARD,
+                                 troughcolor=CARD, activebackground=CARD3, bd=0,
+                                 highlightthickness=0, width=10)
+        senses_sb.pack(side="right", fill="y")
+        self.senses_text.config(yscrollcommand=senses_sb.set)
+        self._setup_senses_tags(self.senses_text)
+        self.senses_text.bind("<MouseWheel>", lambda e: self._on_senses_wheel(e, self.senses_text))
+        self.senses_wrap.pack(fill="x", pady=(10, 4))
+
         self.lbl_sentence = tk.Label(self.back_frame, text="", bg=CARD, fg="#c9d3e0", font=self.f_sentence,
                                      justify="left", anchor="w", wraplength=760)
         self.lbl_sentence.pack(anchor="w", fill="x", pady=(18, 2))
@@ -250,7 +298,7 @@ class App:
             w.bind("<Button-1>", lambda _e: self.reveal_card())
 
         actions = tk.Frame(page, bg=BG)
-        actions.grid(row=2, column=0, sticky="ew", pady=(12, 2))
+        actions.grid(row=3, column=0, sticky="ew", pady=(12, 2))
         actions.grid_columnconfigure(1, weight=1)
         self.study_actions = actions
 
@@ -282,6 +330,9 @@ class App:
                                         command=lambda: self.start_session("extra"),
                                         bg=ACCENT, fg="#ffffff", hover=ACCENT_DK, font=self.f_body_bold, padx=20, pady=10)
         self.btn_more_new.pack(side="left", padx=(0, 10))
+        self.btn_restart = flat_button(self.completion_frame, "重新复习本范围",
+                                       command=self.restart_session,
+                                       bg=CARD2, fg=FG, hover=CARD3, font=self.f_body, padx=18, pady=10)
         self.btn_go_quiz = flat_button(self.completion_frame, "去测验", command=lambda: self.show_page("quiz"),
                                        bg=CARD2, fg=FG, hover=CARD3, font=self.f_body, padx=18, pady=10)
         self.btn_go_quiz.pack(side="left", padx=(0, 10))
@@ -298,12 +349,79 @@ class App:
         for lbl in (self.lbl_def, self.lbl_sentence, self.lbl_cn, self.lbl_src):
             lbl.configure(wraplength=width)
 
+    def _setup_senses_tags(self, widget):
+        widget.tag_configure("head", foreground=MUTED, font=self.f_sense_head, spacing1=4, spacing3=2)
+        widget.tag_configure("pos", foreground=ACCENT, font=self.f_sense_pos)
+        widget.tag_configure("poscode", foreground="#6b7686", font=self.f_small)
+        widget.tag_configure("meaning", foreground=FG, font=self.f_sense,
+                             lmargin1=10, lmargin2=10, spacing3=1)
+        widget.tag_configure("formlabel", foreground=MUTED, font=self.f_form_label)
+        widget.tag_configure("formvalue", foreground="#c9d3e0", font=self.f_form)
+
+    def _on_senses_wheel(self, event, widget):
+        widget.yview_scroll(int(-1 * (event.delta / 120)), "units")
+        return "break"
+
+    def _fill_senses_text(self, widget, word: dict):
+        widget.config(state="normal")
+        widget.delete("1.0", tk.END)
+        senses = word.get("senses") or []
+        forms = word.get("forms") or []
+        pos_display = {
+            "a": "adj", "n": "n", "v": "v", "vt": "vt", "vi": "vi", "adv": "adv",
+            "prep": "prep", "conj": "conj", "pron": "pron", "num": "num", "art": "art",
+            "aux": "aux", "interj": "interj", "abbr": "abbr", "other": "其他",
+        }
+        if senses:
+            widget.insert("end", "词性释义\n", "head")
+            for sense in senses:
+                widget.insert("end", sense.get("label", "释义") + "  ", "pos")
+                code = sense.get("pos", "")
+                widget.insert("end", pos_display.get(code, code) + "\n", "poscode")
+                meanings = sense.get("meanings") or []
+                if meanings:
+                    widget.insert("end", "  " + " · ".join(meanings) + "\n", "meaning")
+        if forms:
+            widget.insert("end", "词形变化\n", "head")
+            for form in forms:
+                widget.insert("end", form.get("label", "变形") + "：", "formlabel")
+                widget.insert("end", " / ".join(form.get("values") or []) + "\n", "formvalue")
+        if not senses and not forms:
+            widget.insert("end", "暂无更多词性释义\n", "formlabel")
+        widget.config(state="disabled")
+        widget.yview_moveto(0)
+
+    def _refresh_scope_buttons(self):
+        for key, btn in getattr(self, "scope_buttons", {}).items():
+            active = key == self.study_scope
+            btn.configure(bg=ACCENT if active else CARD2,
+                          fg="#ffffff" if active else MUTED)
+
+    def change_study_scope(self, scope: str):
+        if scope not in ("auto", "today", "yesterday", "learned", "all"):
+            return
+        self.study_scope = scope
+        self.prog["settings"]["study_scope"] = scope
+        store.save_progress(self.prog)
+        self._refresh_scope_buttons()
+        self.start_session("auto" if scope == "auto" else "scope")
+
+    def _sync_scopes_from_settings(self):
+        self.study_scope = self.prog["settings"].get("study_scope", "auto")
+        if self.study_scope not in ("auto", "today", "yesterday", "learned", "all"):
+            self.study_scope = "auto"
+        self.quiz_scope = self.prog["settings"].get("quiz_scope", "all")
+        if self.quiz_scope not in ("today", "all"):
+            self.quiz_scope = "all"
+        self._refresh_scope_buttons()
+        self._refresh_quiz_scope_buttons()
+
     def refresh_study_status(self):
         s = store.summary(self.words, self.prog)
         daily = int(self.prog["settings"].get("daily_new", 20))
         remain_new = max(0, daily - s["today_new"])
         parts = [f"待复习 {s['due']}", f"新词可学 {remain_new}",
-                 f"今日 新 {s['today_new']} / 复习 {s['today_review']}",
+                 f"今日 新 {s['today_new']} / 复习 {s['today_review']} / 模糊 {s['today_hard']}",
                  f"正确率 {s['accuracy']:.0f}%"]
         self.lbl_status.config(text="    ".join(parts))
         if self.current_word:
@@ -313,22 +431,43 @@ class App:
 
     def start_session(self, mode: str = "auto"):
         today = date.today()
+        self.session_mode = mode
         if mode == "favorites":
             queue = store.favorite_words(self.words, self.prog)
             queue.sort(key=lambda w: ((self.prog["words"].get(w["word"]) or {}).get("due") or "", w.get("rank") or 0))
+            self.session_source = "favorites"
+            self.session_scope = "favorites"
         elif mode == "extra":
             queue = store.new_words(self.words, self.prog)[:10]
+            self.session_source = "extra"
+            self.session_scope = "extra"
+        elif mode == "scope":
+            queue = store.scope_words(self.words, self.prog, self.study_scope, today)
+            self.session_source = "scope"
+            self.session_scope = self.study_scope
         else:
             due = store.due_words(self.words, self.prog, today)
             new = store.new_words(self.words, self.prog)
             daily = int(self.prog["settings"].get("daily_new", 20))
             already = int(store.day_stats(self.prog, today).get("new", 0))
             queue = due + new[:max(0, daily - already)]
+            self.session_source = "auto"
+            self.session_scope = "auto"
         self.queue = list(queue)
         if not self.queue:
             self.show_completion(empty=True)
             return
         self.load_next_card()
+
+    def restart_session(self):
+        if self.session_source == "favorites":
+            self.start_session("favorites")
+        elif self.session_source == "extra":
+            self.start_session("extra")
+        elif self.session_source == "scope":
+            self.start_session("scope")
+        else:
+            self.start_session("auto")
 
     def load_next_card(self):
         self.revealed = False
@@ -384,6 +523,7 @@ class App:
         self.lbl_sentence.config(text=word.get("sentence", ""))
         self.lbl_cn.config(text=word.get("sentence_cn", ""))
         self.lbl_src.config(text=word.get("sentence_src", ""))
+        self._fill_senses_text(self.senses_text, word)
         self.back_frame.pack(fill="both", expand=True, pady=(4, 0))
         self.btn_reveal.grid_remove()
         self.grade_frame.grid()
@@ -395,14 +535,19 @@ class App:
         rec = store.ensure_record(self.prog, word["word"])
         first_time = int(rec.get("seen", 0) or 0) <= 0
         srs.review(rec, grade)
+        store.mark_studied(self.prog, word["word"])
+        day_args = {"new": 1 if first_time else 0, "review": 0 if first_time else 1}
         if grade == "again":
             rec["wrong"] = int(rec.get("wrong", 0) or 0) + 1
+            store.update_day(self.prog, wrong=1, **day_args)
+            self.queue.append(word)
+        elif grade == "hard":
+            rec["hard"] = int(rec.get("hard", 0) or 0) + 1
+            store.update_day(self.prog, hard=1, **day_args)
+            self.queue.append(word)
         else:
             rec["correct"] = int(rec.get("correct", 0) or 0) + 1
-        store.update_day(self.prog, new=1 if first_time else 0, review=0 if first_time else 1,
-                         correct=0 if grade == "again" else 1, wrong=1 if grade == "again" else 0)
-        if grade == "again":
-            self.queue.append(word)
+            store.update_day(self.prog, correct=1, **day_args)
         store.save_progress(self.prog)
         self.load_next_card()
 
@@ -419,19 +564,37 @@ class App:
         self.current_word = None
         self.revealed = False
         n_new = store.new_words(self.words, self.prog)
+        scope_labels = {"today": "当日", "yesterday": "昨日", "learned": "所学", "all": "全部", "auto": "自动计划"}
         if empty:
-            daily = int(self.prog["settings"].get("daily_new", 20))
-            if daily <= 0:
-                hint = "今日新词上限为 0。可到「统计」页调高每日新词，或直接去测验。"
-            elif n_new:
-                hint = "今日计划已达成，可以点「再学 10 个新词」继续，或去测验巩固。"
+            if self.session_source == "favorites":
+                title = "生词本为空"
+                hint = "学习时点「☆ 收藏」即可加入生词本。"
+            elif self.session_source == "scope":
+                label = scope_labels.get(self.session_scope, "当前范围")
+                title = f"{label}范围暂无单词"
+                if self.session_scope == "today":
+                    hint = "今天还没有学习或复习记录，先学几个词，或切换到其他范围。"
+                elif self.session_scope == "yesterday":
+                    hint = "昨天没有学习记录，可以切换到「当日」或「所学」。"
+                elif self.session_scope == "learned":
+                    hint = "还没有开始学习任何单词，请选择「自动计划」或「全部」。"
+                else:
+                    hint = "该范围暂时没有单词。"
             else:
-                hint = "全部单词都已开始学习，休息一下或去测验巩固吧。"
-            self.lbl_word.config(text="暂无待学习的单词", fg=ACCENT)
+                daily = int(self.prog["settings"].get("daily_new", 20))
+                if daily <= 0:
+                    hint = "今日新词上限为 0。可到「统计」页调高每日新词，或直接去测验。"
+                elif n_new:
+                    hint = "今日计划已达成，可以点「再学 10 个新词」继续，或去测验巩固。"
+                else:
+                    hint = "全部单词都已开始学习，休息一下或去测验巩固吧。"
+                title = "暂无待学习的单词"
+            self.lbl_word.config(text=title, fg=ACCENT)
         else:
             s = store.summary(self.words, self.prog)
-            hint = f"今日新词 {s['today_new']} · 复习 {s['today_review']} · 正确率 {s['accuracy']:.0f}%"
-            self.lbl_word.config(text="今日学习完成", fg=GREEN)
+            hint = (f"今日 新 {s['today_new']} · 复习 {s['today_review']} · "
+                    f"模糊 {s['today_hard']} · 正确率 {s['accuracy']:.0f}%")
+            self.lbl_word.config(text="本组学习完成", fg=GREEN)
         self.lbl_ipa.config(text="")
         self.lbl_hint.config(text=hint)
         self.lbl_hint.pack(pady=34)
@@ -440,10 +603,15 @@ class App:
         self.grade_frame.grid_remove()
         self.btn_fav.grid_remove()
         self.completion_frame.grid()
-        if n_new:
+
+        self.btn_more_new.pack_forget()
+        self.btn_restart.pack_forget()
+        if self.session_source in ("auto", "extra") and n_new:
             self.btn_more_new.pack(side="left", padx=(0, 10), before=self.btn_go_quiz)
-        else:
-            self.btn_more_new.pack_forget()
+        if not empty and self.session_source in ("scope", "favorites"):
+            self.btn_restart.config(
+                text="重新复习生词本" if self.session_source == "favorites" else "重新复习本范围")
+            self.btn_restart.pack(side="left", padx=(0, 10), before=self.btn_go_quiz)
         self.refresh_study_status()
 
     # ------------------------------------------------------------------- quiz
@@ -457,6 +625,17 @@ class App:
         top.grid(row=0, column=0, sticky="ew", pady=(0, 8))
         self.lbl_score = tk.Label(top, text="", bg=BG, fg=MUTED, font=self.f_score)
         self.lbl_score.pack(side="left")
+
+        quiz_scope_bar = tk.Frame(top, bg=BG)
+        quiz_scope_bar.pack(side="left", padx=(18, 0))
+        self.quiz_scope_buttons: dict[str, tk.Button] = {}
+        for scope_key, scope_label in (("today", "今日单词"), ("all", "全部单词")):
+            btn = flat_button(quiz_scope_bar, scope_label,
+                              command=lambda k=scope_key: self.change_quiz_scope(k),
+                              bg=CARD2, fg=MUTED, hover=CARD3, font=self.f_scope, padx=12, pady=5)
+            btn.pack(side="left", padx=(0, 4))
+            self.quiz_scope_buttons[scope_key] = btn
+
         self.btn_next = flat_button(top, "下一题  (回车)", command=self.quiz_next,
                                     bg=CARD2, fg=FG, hover=CARD3, font=self.f_body, padx=16, pady=7)
         self.btn_next.pack(side="right")
@@ -502,16 +681,53 @@ class App:
         if 0 <= index < len(self.opt_buttons):
             self.opt_buttons[index].config(bg=CARD3 if entering else CARD2)
 
+    def _refresh_quiz_scope_buttons(self):
+        for key, btn in getattr(self, "quiz_scope_buttons", {}).items():
+            active = key == self.quiz_scope
+            btn.configure(bg=ACCENT if active else CARD2,
+                          fg="#ffffff" if active else MUTED)
+
+    def change_quiz_scope(self, scope: str):
+        if scope not in ("today", "all"):
+            return
+        self.quiz_scope = scope
+        self.prog["settings"]["quiz_scope"] = scope
+        store.save_progress(self.prog)
+        self._refresh_quiz_scope_buttons()
+        self.quiz_stats = {"correct": 0, "wrong": 0, "total": 0}
+        self.quiz = None
+        self.quiz_next()
+
+    def _quiz_pool_for_scope(self) -> list[dict]:
+        if self.quiz_scope == "today":
+            pool = store.today_words(self.words, self.prog)
+        else:
+            pool = list(self.words)
+        return [w for w in pool if w.get("definition")]
+
     def quiz_next(self):
-        word = random.choice(self.quiz_pool)
+        pool = self._quiz_pool_for_scope()
+        if not pool:
+            self.quiz = None
+            self.quiz_word.config(text="今日暂无学习记录" if self.quiz_scope == "today" else "暂无可用单词")
+            self.quiz_ipa.config(text="")
+            self.quiz_prompt.config(
+                text="先去学习页复习，或切换到「全部单词」" if self.quiz_scope == "today" else "请先导入词库")
+            self.lbl_feedback.config(text="", fg=MUTED)
+            for btn in self.opt_buttons:
+                btn.config(text="", state="disabled", bg=CARD2, fg=MUTED, cursor="arrow")
+            self._update_score()
+            return
+        word = random.choice(pool)
         correct = word["definition"]
-        pool = [d for d in self.definitions if d != correct]
-        distractors = random.sample(pool, 3)
+        others = [d for d in self.definitions if d != correct]
+        distractors = random.sample(others, 3)
         options = [correct] + distractors
         random.shuffle(options)
         self.quiz = {"word": word, "correct": correct, "options": options, "answered": False}
         self.quiz_word.config(text=word["word"])
         self.quiz_ipa.config(text=word.get("ipa", ""))
+        self.quiz_prompt.config(text="选出正确的中文释义")
         self.lbl_feedback.config(text="")
         for i, btn in enumerate(self.opt_buttons):
             btn.config(text=f"{'ABCD'[i]}.  {options[i]}", bg=CARD2, fg=FG, state="normal", cursor="hand2")
@@ -596,6 +812,23 @@ class App:
         self.fav_def = tk.Label(din, text="", bg=CARD, fg=FG, font=self.f_def, justify="left",
                                 anchor="w", wraplength=420)
         self.fav_def.pack(anchor="w", fill="x", pady=(14, 8))
+
+        self.fav_senses_wrap = tk.Frame(din, bg=CARD)
+        self.fav_senses = tk.Text(
+            self.fav_senses_wrap, height=4, bg=CARD, fg=FG, font=self.f_sense,
+            wrap="word", bd=0, highlightthickness=0, padx=0, pady=0,
+            insertbackground=CARD, selectbackground=CARD3, takefocus=0,
+        )
+        self.fav_senses.pack(side="left", fill="both", expand=True)
+        fav_sb = tk.Scrollbar(self.fav_senses_wrap, command=self.fav_senses.yview, bg=CARD,
+                              troughcolor=CARD, activebackground=CARD3, bd=0,
+                              highlightthickness=0, width=10)
+        fav_sb.pack(side="right", fill="y")
+        self.fav_senses.config(yscrollcommand=fav_sb.set)
+        self._setup_senses_tags(self.fav_senses)
+        self.fav_senses.bind("<MouseWheel>", lambda e: self._on_senses_wheel(e, self.fav_senses))
+        self.fav_senses_wrap.pack(fill="x", pady=(0, 8))
+
         self.fav_sentence = tk.Label(din, text="", bg=CARD, fg="#c9d3e0", font=self.f_sentence,
                                      justify="left", anchor="w", wraplength=420)
         self.fav_sentence.pack(anchor="w", fill="x")
@@ -633,6 +866,7 @@ class App:
             self.fav_def.config(text="学习时点「☆ 收藏」即可加入生词本。")
             self.fav_sentence.config(text="")
             self.fav_cn.config(text="")
+            self._fill_senses_text(self.fav_senses, {})
 
     def _on_fav_select(self, _event):
         sel = self.fav_list.curselection()
@@ -646,6 +880,7 @@ class App:
         self.fav_word.config(text=word["word"])
         self.fav_ipa.config(text=word.get("ipa", ""))
         self.fav_def.config(text=word.get("definition", ""))
+        self._fill_senses_text(self.fav_senses, word)
         self.fav_sentence.config(text=word.get("sentence", ""))
         self.fav_cn.config(text=word.get("sentence_cn", ""))
 
@@ -689,8 +924,9 @@ class App:
 
         chart_wrap = tk.Frame(page, bg=CARD, highlightbackground=BORDER, highlightthickness=1)
         chart_wrap.grid(row=1, column=0, sticky="nsew", pady=12)
-        tk.Label(chart_wrap, text="近 7 天学习量（蓝色新词 / 绿色复习）", bg=CARD, fg=MUTED,
-                 font=self.f_small).pack(anchor="w", padx=16, pady=(10, 0))
+        self.lbl_chart_title = tk.Label(chart_wrap, text="近 7 天学习量（蓝色新词 / 绿色复习）", bg=CARD, fg=MUTED,
+                                        font=self.f_small)
+        self.lbl_chart_title.pack(anchor="w", padx=16, pady=(10, 0))
         self.chart = tk.Canvas(chart_wrap, bg=CARD, highlightthickness=0, height=170)
         self.chart.pack(fill="both", expand=True, padx=12, pady=(4, 10))
         self.chart.bind("<Configure>", lambda _e: self.draw_chart())
@@ -718,7 +954,7 @@ class App:
         flat_button(tools, "重置进度", command=self.reset_progress, bg="#3a2226", fg="#ff9b9b",
                     hover="#4a2a2f", font=self.f_body, padx=14, pady=6).pack(side="left")
 
-        tk.Label(page, text="数据来源：exam-data/CETVocabulary · CC BY-NC-SA 4.0（仅限非商业使用）",
+        tk.Label(page, text="词库：exam-data/CETVocabulary · 释义：ECDICT (MIT) · 发音：ismartcoding/endict",
                  bg=BG, fg="#5d6775", font=self.f_src).grid(row=3, column=0, sticky="w", pady=(8, 0))
 
         return page
@@ -729,6 +965,9 @@ class App:
         self.stat_values["due"].config(text=str(s["due"]))
         self.stat_values["favorites"].config(text=str(s["favorites"]))
         self.stat_values["streak"].config(text=f"{s['streak']} 天")
+        self.lbl_chart_title.config(
+            text=(f"近 7 天学习量（蓝色新词 / 绿色复习） · 今日 新 {s['today_new']} / "
+                  f"复习 {s['today_review']} / 模糊 {s['today_hard']} · 正确率 {s['accuracy']:.0f}%"))
         self.small_stats = s
         try:
             self.spin_daily.delete(0, tk.END)
@@ -823,6 +1062,9 @@ class App:
         self.prog.setdefault("days", {})
         self.prog["settings"] = {**store.DEFAULT_SETTINGS, **(self.prog.get("settings") or {})}
         store.save_progress(self.prog)
+        self._sync_scopes_from_settings()
+        self.quiz = None
+        self.start_session("auto" if self.study_scope == "auto" else "scope")
         self.refresh_all()
 
     def reset_progress(self):
@@ -830,8 +1072,10 @@ class App:
             return
         self.prog = store.empty_progress()
         store.save_progress(self.prog)
-        self.refresh_all()
+        self._sync_scopes_from_settings()
+        self.quiz = None
         self.start_session("auto")
+        self.refresh_all()
         self.show_page("study")
 
     def refresh_all(self):

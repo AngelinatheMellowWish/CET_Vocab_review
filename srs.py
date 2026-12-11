@@ -25,6 +25,7 @@ def new_record() -> dict:
         "fav": False,
         "correct": 0,
         "wrong": 0,
+        "hard": 0,
         "seen": 0,
     }
 

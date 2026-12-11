@@ -9,6 +9,19 @@ The code in this repository is MIT-licensed (see `LICENSE`). The assets below ar
 - Licence: **CC BY-NC-SA 4.0 — non-commercial use only**
 - Licence text: https://creativecommons.org/licenses/by-nc-sa/4.0/
 
+## Part-of-speech senses / 词性义项
+
+- Source: ECDICT, https://github.com/skywind3000/ECDICT
+- Licence: MIT
+- Extracted from the filtered SQLite subset: https://huggingface.co/datasets/banko3/loop-back
+- Coverage: 1,252 / 1,253 words. `deregulate` has no ECDICT entry and falls back to the official definition.
+
+## Word forms / 词形变化
+
+- Generated at build time with LemmInflect, https://github.com/bjascob/LemmInflect
+- Licence: MIT
+- Coverage: 1,042 / 1,253 words.
+
 ## Pronunciation audio / 发音
 
 - Source: https://github.com/ismartcoding/endict
